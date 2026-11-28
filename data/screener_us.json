@@ -5,7 +5,7 @@
       "name": "ECHOSTAR CORP A",
       "per": 3.2186365,
       "pbr": 1.5236346,
-      "change_percent": 3.53394,
+      "change_percent": 3.5339385,
       "market_cap": 25830129664
     },
     {
@@ -21,7 +21,7 @@
       "name": "SUPER MICRO COMPUTER INC",
       "per": 5.0126586,
       "pbr": 1.3225716,
-      "change_percent": 1.93051,
+      "change_percent": 1.9305052,
       "market_cap": 15663243264
     },
     {
@@ -29,7 +29,7 @@
       "name": "SANDISK CORP",
       "per": 5.4578004,
       "pbr": 5.4227815,
-      "change_percent": 15.962499999999999,
+      "change_percent": 15.962504999999998,
       "market_cap": 97166557184
     },
     {
@@ -59,7 +59,7 @@
     {
       "code": "MPC",
       "name": "MARATHON PETROLEUM CORP",
-      "per": 7.1289873,
+      "per": 6.8611746,
       "pbr": 4.263235,
       "change_percent": 3.90736,
       "market_cap": 97967161344
@@ -67,7 +67,7 @@
     {
       "code": "SYF",
       "name": "SYNCHRONY FINANCIAL",
-      "per": 7.282881,
+      "per": 7.177983,
       "pbr": 1.4626833,
       "change_percent": 1.51316,
       "market_cap": 21726715904
@@ -85,7 +85,7 @@
       "name": "APA CORP",
       "per": 7.4959345,
       "pbr": 2.1823516,
-      "change_percent": 1.36323,
+      "change_percent": 1.3632343,
       "market_cap": 15478350848
     },
     {
@@ -93,13 +93,13 @@
       "name": "EXPAND ENERGY CORP",
       "per": 7.545297,
       "pbr": 1.0356957,
-      "change_percent": 0.7836809,
+      "change_percent": 0.7836814,
       "market_cap": 20197218304
     },
     {
       "code": "PSX",
       "name": "PHILLIPS 66",
-      "per": 7.765234,
+      "per": 7.570982,
       "pbr": 2.7509885,
       "change_percent": 2.55845,
       "market_cap": 94444314624
@@ -113,11 +113,19 @@
       "market_cap": 11124552704
     },
     {
+      "code": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "per": 8.088897,
+      "pbr": 5.287699,
+      "change_percent": 7.600833499999999,
+      "market_cap": 734245748736
+    },
+    {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.253164,
+      "per": 8.15,
       "pbr": 1.0003452,
-      "change_percent": 1.3602801,
+      "change_percent": 1.3602813999999999,
       "market_cap": 92610240512
     },
     {
@@ -131,25 +139,17 @@
     {
       "code": "FSLR",
       "name": "FIRST SOLAR INC",
-      "per": 8.662232,
+      "per": 8.553398,
       "pbr": 1.4794437,
-      "change_percent": 1.2780599,
+      "change_percent": 1.2780628,
       "market_cap": 16097453056
-    },
-    {
-      "code": "MU",
-      "name": "MICRON TECHNOLOGY INC",
-      "per": 8.703753,
-      "pbr": 5.287699,
-      "change_percent": 7.60083,
-      "market_cap": 734245748736
     },
     {
       "code": "LULU",
       "name": "LULULEMON ATHLETICA INC",
-      "per": 8.889712,
+      "per": 8.846028,
       "pbr": 2.5177157,
-      "change_percent": 0.530528,
+      "change_percent": 0.53052837,
       "market_cap": 12510364672
     },
     {
@@ -197,7 +197,7 @@
     {
       "code": "APTV",
       "name": "APTIV PLC",
-      "per": 10.639665,
+      "per": 10.493113,
       "pbr": 0.88271415,
       "change_percent": 1.4380799999999998,
       "market_cap": 7710561792
@@ -245,9 +245,9 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.253164,
+      "per": 8.15,
       "pbr": 1.0003452,
-      "change_percent": 1.3602801,
+      "change_percent": 1.3602813999999999,
       "market_cap": 92610240512
     },
     {
@@ -255,7 +255,7 @@
       "name": "HUNTINGTON BANCSHARES INC",
       "per": 12.327868,
       "pbr": 1.0346013,
-      "change_percent": 1.07527,
+      "change_percent": 1.0752678,
       "market_cap": 30311424000
     },
     {
@@ -263,7 +263,7 @@
       "name": "EXPAND ENERGY CORP",
       "per": 7.545297,
       "pbr": 1.0356957,
-      "change_percent": 0.7836809,
+      "change_percent": 0.7836814,
       "market_cap": 20197218304
     },
     {
@@ -329,13 +329,13 @@
       "name": "SANDISK CORP",
       "per": 5.4578004,
       "pbr": 5.4227815,
-      "change_percent": 15.962499999999999,
+      "change_percent": 15.962504999999998,
       "market_cap": 97166557184
     },
     {
       "code": "COHR",
       "name": "COHERENT CORP",
-      "per": 46.333332,
+      "per": 40.615242,
       "pbr": 3.8897674,
       "change_percent": 14.068,
       "market_cap": 44077379584
@@ -345,7 +345,7 @@
       "name": "LUMENTUM HOLDINGS INC",
       "per": null,
       "pbr": 10.196751,
-      "change_percent": 7.98397,
+      "change_percent": 7.983973,
       "market_cap": 46669176832
     },
     {
@@ -353,15 +353,15 @@
       "name": "SEAGATE TECHNOLOGY HOLDINGS",
       "per": 26.725748,
       "pbr": 33.905003,
-      "change_percent": 7.90338,
+      "change_percent": 7.903376,
       "market_cap": 116998111232
     },
     {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "per": 8.703753,
+      "per": 8.088897,
       "pbr": 5.287699,
-      "change_percent": 7.60083,
+      "change_percent": 7.600833499999999,
       "market_cap": 734245748736
     },
     {
@@ -377,15 +377,15 @@
       "name": "MARVELL TECHNOLOGY INC",
       "per": 46.230263,
       "pbr": 6.649633,
-      "change_percent": 7.3398,
+      "change_percent": 7.339801,
       "market_cap": 126453088256
     },
     {
       "code": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "per": 10.274709,
+      "per": 9.583661,
       "pbr": 11.686736,
-      "change_percent": 7.21599,
+      "change_percent": 7.215993,
       "market_cap": 109343563776
     },
     {
@@ -433,15 +433,15 @@
       "name": "QUALCOMM INC",
       "per": 14.115748,
       "pbr": 6.32145,
-      "change_percent": 6.29076,
+      "change_percent": 6.290763000000001,
       "market_cap": 191818907648
     },
     {
       "code": "HONA",
       "name": "HONEYWELL AEROSPACE INC",
-      "per": 47.478756,
+      "per": 44.693336,
       "pbr": null,
-      "change_percent": 6.1834796999999995,
+      "change_percent": 6.1834834999999995,
       "market_cap": 53134536704
     },
     {
@@ -449,15 +449,15 @@
       "name": "ON SEMICONDUCTOR",
       "per": 38.73684,
       "pbr": 3.4102142,
-      "change_percent": 6.01792,
+      "change_percent": 6.017923,
       "market_cap": 25786202112
     },
     {
       "code": "AXON",
       "name": "AXON ENTERPRISE INC",
-      "per": 116.8746,
+      "per": 110.14546,
       "pbr": 7.863958,
-      "change_percent": 5.95541,
+      "change_percent": 5.955407,
       "market_cap": 29599162368
     },
     {
@@ -465,7 +465,7 @@
       "name": "MONOLITHIC POWER SYSTEMS INC",
       "per": 69.08903,
       "pbr": 16.531023,
-      "change_percent": 5.8922,
+      "change_percent": 5.8922023,
       "market_cap": 61692497920
     },
     {
@@ -481,7 +481,7 @@
       "name": "SKYWORKS SOLUTIONS INC",
       "per": 76.01755,
       "pbr": 2.2605975,
-      "change_percent": 5.67004,
+      "change_percent": 5.6700420000000005,
       "market_cap": 20352501760
     }
   ],
@@ -500,15 +500,15 @@
       "name": "EXPAND ENERGY CORP",
       "per": 7.545297,
       "pbr": 1.0356957,
-      "change_percent": 0.7836809,
+      "change_percent": 0.7836814,
       "market_cap": 20197218304
     },
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.253164,
+      "per": 8.15,
       "pbr": 1.0003452,
-      "change_percent": 1.3602801,
+      "change_percent": 1.3602813999999999,
       "market_cap": 92610240512
     }
   ],
@@ -518,18 +518,18 @@
       "name": "SANDISK CORP",
       "per": 5.4578004,
       "pbr": 5.4227815,
-      "change_percent": 15.962499999999999,
+      "change_percent": 15.962504999999998,
       "market_cap": 97166557184
     },
     {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "per": 8.703753,
+      "per": 8.088897,
       "pbr": 5.287699,
-      "change_percent": 7.60083,
+      "change_percent": 7.600833499999999,
       "market_cap": 734245748736
     }
   ],
   "pbr_rise": [],
-  "generated_at": "2026-11-28T09:39:39+00:00"
+  "generated_at": "2026-11-28T17:54:02+00:00"
 }
