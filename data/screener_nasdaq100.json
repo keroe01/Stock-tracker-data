@@ -97,14 +97,6 @@
       "market_cap": 3380358152192
     },
     {
-      "code": "INTU",
-      "name": "Intuit",
-      "per": 15.477519,
-      "pbr": 3.9452763,
-      "change_percent": 0.080966146,
-      "market_cap": 71647854592
-    },
-    {
       "code": "NVDA",
       "name": "Nvidia",
       "per": 16.04371,
@@ -135,6 +127,14 @@
       "pbr": 3.2124655,
       "change_percent": 2.3699261,
       "market_cap": 180277608448
+    },
+    {
+      "code": "INTU",
+      "name": "Intuit",
+      "per": 16.521265,
+      "pbr": 3.8429146,
+      "change_percent": 0.080966146,
+      "market_cap": 71647854592
     },
     {
       "code": "NFLX",
@@ -230,7 +230,7 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
@@ -423,7 +423,7 @@
     {
       "code": "AXON",
       "name": "Axon Enterprise",
-      "per": 110.14546,
+      "per": 116.8746,
       "pbr": 7.863958,
       "change_percent": 5.955407,
       "market_cap": 29599162368
@@ -431,7 +431,7 @@
     {
       "code": "MPWR",
       "name": "Monolithic Power Systems",
-      "per": 69.08903,
+      "per": 69.35417,
       "pbr": 16.531023,
       "change_percent": 5.8922023,
       "market_cap": 61692497920
@@ -456,7 +456,7 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
@@ -567,7 +567,7 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
@@ -580,5 +580,5 @@
       "market_cap": 305080991744
     }
   ],
-  "generated_at": "2026-11-28T17:54:03+00:00"
+  "generated_at": "2026-11-28T23:10:28+00:00"
 }
