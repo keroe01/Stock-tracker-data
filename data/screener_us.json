@@ -73,6 +73,14 @@
       "market_cap": 21726715904
     },
     {
+      "code": "EXE",
+      "name": "EXPAND ENERGY CORP",
+      "per": 7.487157,
+      "pbr": 1.0356957,
+      "change_percent": 0.7836814,
+      "market_cap": 20197218304
+    },
+    {
       "code": "VLO",
       "name": "VALERO ENERGY CORP",
       "per": 7.4912443,
@@ -87,14 +95,6 @@
       "pbr": 2.1823516,
       "change_percent": 1.3632343,
       "market_cap": 15478350848
-    },
-    {
-      "code": "EXE",
-      "name": "EXPAND ENERGY CORP",
-      "per": 7.545297,
-      "pbr": 1.0356957,
-      "change_percent": 0.7836814,
-      "market_cap": 20197218304
     },
     {
       "code": "PSX",
@@ -155,7 +155,7 @@
     {
       "code": "MKC",
       "name": "MCCORMICK + CO NON VTG SHRS",
-      "per": 9.012704,
+      "per": 8.980108,
       "pbr": 1.9079453,
       "change_percent": -0.38114102,
       "market_cap": 13361741824
@@ -197,7 +197,7 @@
     {
       "code": "APTV",
       "name": "APTIV PLC",
-      "per": 10.639665,
+      "per": 10.493113,
       "pbr": 0.88271415,
       "change_percent": 1.4380799999999998,
       "market_cap": 7710561792
@@ -213,7 +213,7 @@
     {
       "code": "LEN",
       "name": "LENNAR CORP A",
-      "per": 16.42939,
+      "per": 16.304922,
       "pbr": 0.94999003,
       "change_percent": -0.80655,
       "market_cap": 20480831488
@@ -237,7 +237,7 @@
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 11.266081,
+      "per": 11.050669,
       "pbr": 0.99982697,
       "change_percent": 1.9941699,
       "market_cap": 191325077504
@@ -261,7 +261,7 @@
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.545297,
+      "per": 7.487157,
       "pbr": 1.0356957,
       "change_percent": 0.7836814,
       "market_cap": 20197218304
@@ -309,7 +309,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 9.111808,
+      "per": 9.161589,
       "pbr": 1.1441467,
       "change_percent": 0.544227,
       "market_cap": 16150746112
@@ -317,7 +317,7 @@
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 12.634344,
+      "per": 12.483033,
       "pbr": 1.1477547,
       "change_percent": 1.2629599,
       "market_cap": 26216458240
@@ -391,7 +391,7 @@
     {
       "code": "P",
       "name": "EVERPURE INC A",
-      "per": 117.97674,
+      "per": 110.28261,
       "pbr": 20.003942,
       "change_percent": 7.14964,
       "market_cap": 33809238016
@@ -415,7 +415,7 @@
     {
       "code": "BE",
       "name": "BLOOM ENERGY CORP  A",
-      "per": 98.8,
+      "per": 92.625,
       "pbr": 24.926607,
       "change_percent": 6.625680000000001,
       "market_cap": 48197955584
@@ -431,7 +431,7 @@
     {
       "code": "QCOM",
       "name": "QUALCOMM INC",
-      "per": 14.115748,
+      "per": 13.27926,
       "pbr": 6.32145,
       "change_percent": 6.290763000000001,
       "market_cap": 191818907648
@@ -447,7 +447,7 @@
     {
       "code": "ON",
       "name": "ON SEMICONDUCTOR",
-      "per": 36.596684,
+      "per": 38.73684,
       "pbr": 3.4102142,
       "change_percent": 6.017923,
       "market_cap": 25786202112
@@ -455,7 +455,7 @@
     {
       "code": "AXON",
       "name": "AXON ENTERPRISE INC",
-      "per": 116.8746,
+      "per": 110.14546,
       "pbr": 7.863958,
       "change_percent": 5.955407,
       "market_cap": 29599162368
@@ -463,7 +463,7 @@
     {
       "code": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
-      "per": 69.35417,
+      "per": 69.08903,
       "pbr": 16.531023,
       "change_percent": 5.8922023,
       "market_cap": 61692497920
@@ -471,7 +471,7 @@
     {
       "code": "CIEN",
       "name": "CIENA CORP",
-      "per": 50.807915,
+      "per": 54.36017,
       "pbr": 11.910686,
       "change_percent": 5.6798,
       "market_cap": 36385230848
@@ -498,7 +498,7 @@
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.545297,
+      "per": 7.487157,
       "pbr": 1.0356957,
       "change_percent": 0.7836814,
       "market_cap": 20197218304
@@ -531,5 +531,5 @@
     }
   ],
   "pbr_rise": [],
-  "generated_at": "2026-11-29T14:49:46+00:00"
+  "generated_at": "2026-11-29T22:24:20+00:00"
 }
