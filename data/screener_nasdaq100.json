@@ -97,6 +97,22 @@
       "market_cap": 3380358152192
     },
     {
+      "code": "INTU",
+      "name": "Intuit",
+      "per": 15.468715,
+      "pbr": 3.9452763,
+      "change_percent": 0.080966146,
+      "market_cap": 71647854592
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 15.92953,
+      "pbr": 2.3406143,
+      "change_percent": 2.3943067,
+      "market_cap": 47141437440
+    },
+    {
       "code": "NVDA",
       "name": "Nvidia",
       "per": 16.04371,
@@ -113,28 +129,12 @@
       "market_cap": 111845228544
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.312716,
-      "pbr": 2.3406143,
-      "change_percent": 2.3943067,
-      "market_cap": 47141437440
-    },
-    {
       "code": "TMUS",
       "name": "T-Mobile US",
       "per": 16.411766,
       "pbr": 3.2124655,
       "change_percent": 2.3699261,
       "market_cap": 180277608448
-    },
-    {
-      "code": "INTU",
-      "name": "Intuit",
-      "per": 16.521265,
-      "pbr": 3.8429146,
-      "change_percent": 0.080966146,
-      "market_cap": 71647854592
     },
     {
       "code": "NFLX",
@@ -237,7 +237,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.312716,
+      "per": 15.92953,
       "pbr": 2.3406143,
       "change_percent": 2.3943067,
       "market_cap": 47141437440
@@ -522,7 +522,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.312716,
+      "per": 15.92953,
       "pbr": 2.3406143,
       "change_percent": 2.3943067,
       "market_cap": 47141437440
@@ -580,5 +580,5 @@
       "market_cap": 305080991744
     }
   ],
-  "generated_at": "2026-11-28T23:10:28+00:00"
+  "generated_at": "2026-11-29T04:48:04+00:00"
 }
