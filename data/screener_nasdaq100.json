@@ -49,20 +49,20 @@
       "market_cap": 125870948352
     },
     {
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 11.1617,
+      "pbr": 3.234611,
+      "change_percent": 1.50155015,
+      "market_cap": 72510078976
+    },
+    {
       "code": "PYPL",
       "name": "PayPal",
       "per": 11.28626,
       "pbr": 2.5407054,
       "change_percent": 2.3006365,
       "market_cap": 49125130240
-    },
-    {
-      "code": "HON",
-      "name": "Honeywell Technologies",
-      "per": 11.327714,
-      "pbr": 3.234611,
-      "change_percent": 1.50155015,
-      "market_cap": 72510078976
     },
     {
       "code": "ADBE",
@@ -75,7 +75,7 @@
     {
       "code": "QCOM",
       "name": "Qualcomm",
-      "per": 13.27926,
+      "per": 14.115748,
       "pbr": 6.32145,
       "change_percent": 6.290763000000001,
       "market_cap": 191818907648
@@ -99,10 +99,18 @@
     {
       "code": "INTU",
       "name": "Intuit",
-      "per": 15.477519,
+      "per": 15.468715,
       "pbr": 3.9452763,
       "change_percent": 0.080966146,
       "market_cap": 71647854592
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 15.92953,
+      "pbr": 2.3406143,
+      "change_percent": 2.3943067,
+      "market_cap": 47141437440
     },
     {
       "code": "NVDA",
@@ -119,14 +127,6 @@
       "pbr": null,
       "change_percent": 0.5953173,
       "market_cap": 111845228544
-    },
-    {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.312716,
-      "pbr": 2.3406143,
-      "change_percent": 2.3943067,
-      "market_cap": 47141437440
     },
     {
       "code": "TMUS",
@@ -230,14 +230,14 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.312716,
+      "per": 15.92953,
       "pbr": 2.3406143,
       "change_percent": 2.3943067,
       "market_cap": 47141437440
@@ -309,7 +309,7 @@
     {
       "code": "HON",
       "name": "Honeywell Technologies",
-      "per": 11.327714,
+      "per": 11.1617,
       "pbr": 3.234611,
       "change_percent": 1.50155015,
       "market_cap": 72510078976
@@ -391,7 +391,7 @@
     {
       "code": "QCOM",
       "name": "Qualcomm",
-      "per": 13.27926,
+      "per": 14.115748,
       "pbr": 6.32145,
       "change_percent": 6.290763000000001,
       "market_cap": 191818907648
@@ -431,7 +431,7 @@
     {
       "code": "MPWR",
       "name": "Monolithic Power Systems",
-      "per": 69.08903,
+      "per": 69.35417,
       "pbr": 16.531023,
       "change_percent": 5.8922023,
       "market_cap": 61692497920
@@ -456,14 +456,14 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
     {
       "code": "PLTR",
       "name": "Palantir Technologies",
-      "per": 121.24648,
+      "per": 115.55033,
       "pbr": 36.938427,
       "change_percent": 5.2448206,
       "market_cap": 414843207680
@@ -504,6 +504,14 @@
       "market_cap": 125870948352
     },
     {
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 11.1617,
+      "pbr": 3.234611,
+      "change_percent": 1.50155015,
+      "market_cap": 72510078976
+    },
+    {
       "code": "PYPL",
       "name": "PayPal",
       "per": 11.28626,
@@ -512,17 +520,9 @@
       "market_cap": 49125130240
     },
     {
-      "code": "HON",
-      "name": "Honeywell Technologies",
-      "per": 11.327714,
-      "pbr": 3.234611,
-      "change_percent": 1.50155015,
-      "market_cap": 72510078976
-    },
-    {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.312716,
+      "per": 15.92953,
       "pbr": 2.3406143,
       "change_percent": 2.3943067,
       "market_cap": 47141437440
@@ -556,7 +556,7 @@
     {
       "code": "QCOM",
       "name": "Qualcomm",
-      "per": 13.27926,
+      "per": 14.115748,
       "pbr": 6.32145,
       "change_percent": 6.290763000000001,
       "market_cap": 191818907648
@@ -567,7 +567,7 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.1317258,
+      "pbr": 2.1306596,
       "change_percent": 5.259444,
       "market_cap": 26203047936
     },
@@ -580,5 +580,5 @@
       "market_cap": 305080991744
     }
   ],
-  "generated_at": "2026-11-29T22:24:21+00:00"
+  "generated_at": "2026-11-30T05:23:11+00:00"
 }
