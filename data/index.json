@@ -3,80 +3,80 @@
     "symbol": "^KS11",
     "name": "KOSPI",
     "group": "main",
-    "price": 4915.68017578125,
-    "change": 204.47021484375,
-    "change_percent": 4.340078589982047,
+    "price": 5284.580078125,
+    "change": 63.41015625,
+    "change_percent": 1.214481757897442,
     "currency": "KRW",
-    "collected_at": "2026-11-30T17:54:46+00:00"
+    "collected_at": "2026-12-01T08:13:47+00:00"
   },
   {
     "symbol": "^IXIC",
     "name": "NASDAQ",
     "group": "main",
-    "price": 24484.462890625,
-    "change": 354.962890625,
-    "change_percent": 1.4710743721378396,
+    "price": 24479.2109375,
+    "change": 349.7109375,
+    "change_percent": 1.4493086781740194,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:47+00:00"
+    "collected_at": "2026-12-01T08:13:47+00:00"
   },
   {
     "symbol": "^KS200",
     "name": "코스피200 (선물 기초지수)",
     "group": "futures",
-    "price": 810.010009765625,
-    "change": 51.50000976562501,
-    "change_percent": 6.789628319418995,
-    "currency": null,
-    "collected_at": "2026-11-30T17:54:47+00:00"
+    "price": 820.5599975585938,
+    "change": 10.549997558593759,
+    "change_percent": 1.3024527547306526,
+    "currency": "KRW",
+    "collected_at": "2026-12-01T08:13:47+00:00"
   },
   {
     "symbol": "^GSPC",
     "name": "S&P 500",
     "group": "main",
-    "price": 7360.08984375,
-    "change": 62.599609375,
-    "change_percent": 0.8578238183879036,
+    "price": 7344.72998046875,
+    "change": 47.23974609375,
+    "change_percent": 0.6473423680819202,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:47+00:00"
+    "collected_at": "2026-12-01T08:13:48+00:00"
   },
   {
     "symbol": "^DJI",
     "name": "DOW",
     "group": "main",
-    "price": 50968.98046875,
-    "change": 194.0390625,
-    "change_percent": 0.38215516773814595,
+    "price": 50823.73046875,
+    "change": 48.7890625,
+    "change_percent": 0.09608886026994892,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:47+00:00"
+    "collected_at": "2026-12-01T08:13:48+00:00"
   },
   {
     "symbol": "ES=F",
     "name": "S&P500 선물",
     "group": "futures",
-    "price": 7355.25,
-    "change": 47.0,
-    "change_percent": 0.643108815379879,
+    "price": 7376.0,
+    "change": 25.0,
+    "change_percent": 0.34008978370289755,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:48+00:00"
+    "collected_at": "2026-12-01T08:13:48+00:00"
   },
   {
     "symbol": "YM=F",
     "name": "다우 선물",
     "group": "futures",
-    "price": 50897.0,
-    "change": 76.0,
-    "change_percent": 0.14954447964424156,
+    "price": 51005.0,
+    "change": 154.0,
+    "change_percent": 0.3028455684253997,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:48+00:00"
+    "collected_at": "2026-12-01T08:13:48+00:00"
   },
   {
     "symbol": "NQ=F",
     "name": "나스닥100 선물",
     "group": "futures",
-    "price": 27119.0,
-    "change": 354.0,
-    "change_percent": 1.3226228283205679,
+    "price": 27154.0,
+    "change": 53.5,
+    "change_percent": 0.19741333185734578,
     "currency": "USD",
-    "collected_at": "2026-11-30T17:54:48+00:00"
+    "collected_at": "2026-12-01T08:13:49+00:00"
   }
 ]
