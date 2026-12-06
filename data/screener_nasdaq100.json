@@ -3,7 +3,7 @@
     {
       "code": "SNDK",
       "name": "Sandisk",
-      "per": 6.5344386,
+      "per": 6.551151,
       "pbr": 6.509116,
       "change_percent": 1.3251499999999998,
       "market_cap": 116631740416
@@ -59,7 +59,7 @@
     {
       "code": "HON",
       "name": "Honeywell Technologies",
-      "per": 11.538919,
+      "per": 11.36981,
       "pbr": 3.2949204,
       "change_percent": -1.92988,
       "market_cap": 73862029312
@@ -83,7 +83,7 @@
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 14.712794,
+      "per": 14.636364,
       "pbr": 5.2520227,
       "change_percent": -2.0817399,
       "market_cap": 3463834501120
@@ -91,7 +91,7 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.(Class A)",
-      "per": 14.902873,
+      "per": 14.802386,
       "pbr": 5.3198752,
       "change_percent": -2.16653,
       "market_cap": 3508584841216
@@ -181,7 +181,7 @@
     {
       "code": "FANG",
       "name": "Diamondback Energy",
-      "per": 24.545088,
+      "per": 24.25133,
       "pbr": 1.3069183,
       "change_percent": 0.479336,
       "market_cap": 50911838208
@@ -238,7 +238,7 @@
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.4209876,
+      "pbr": 2.422199,
       "change_percent": -11.4932,
       "market_cap": 29773529088
     },
@@ -375,15 +375,15 @@
     {
       "code": "ADSK",
       "name": "Autodesk",
-      "per": 30.043478,
-      "pbr": 14.941002,
+      "per": 26.932074,
+      "pbr": 13.171941,
       "change_percent": 2.0033700000000003,
       "market_cap": 50304802816
     },
     {
       "code": "CTAS",
       "name": "Cintas",
-      "per": 43.86193,
+      "per": 44.210735,
       "pbr": 17.0707,
       "change_percent": 1.82701,
       "market_cap": 88301559808
@@ -423,8 +423,8 @@
     {
       "code": "WDAY",
       "name": "Workday, Inc.",
-      "per": 35.340126,
-      "pbr": 6.473419,
+      "per": 35.125507,
+      "pbr": 6.6090274,
       "change_percent": 1.74143,
       "market_cap": 41297760256
     },
@@ -580,5 +580,5 @@
       "market_cap": 105396813824
     }
   ],
-  "generated_at": "2026-12-05T18:41:36+00:00"
+  "generated_at": "2026-12-06T01:23:12+00:00"
 }
