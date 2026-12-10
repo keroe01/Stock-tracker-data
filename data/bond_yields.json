@@ -34130,5 +34130,33 @@
     "date": "2026-12-09",
     "yield": 3.951,
     "collected_at": "2026-12-10T04:53:52+00:00"
+  },
+  {
+    "country": "US",
+    "maturity": "10Y",
+    "date": "2026-12-10",
+    "yield": 4.93,
+    "collected_at": "2026-12-10T21:40:38+00:00"
+  },
+  {
+    "country": "US",
+    "maturity": "30Y",
+    "date": "2026-12-10",
+    "yield": 5.3,
+    "collected_at": "2026-12-10T21:40:38+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "10Y",
+    "date": "2026-12-10",
+    "yield": 3.73,
+    "collected_at": "2026-12-10T21:40:46+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "30Y",
+    "date": "2026-12-10",
+    "yield": 3.891,
+    "collected_at": "2026-12-10T21:40:46+00:00"
   }
 ]
