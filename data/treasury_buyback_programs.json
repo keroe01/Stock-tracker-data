@@ -2,7 +2,7 @@
   {
     "symbol": "000660.KS",
     "name": "SK하이닉스",
-    "collected_at": "2026-12-13T09:23:15+00:00",
+    "collected_at": "2026-12-14T16:38:57+00:00",
     "decl_date": "2026-08-19",
     "method": "직접",
     "acq_disp": "취득",
@@ -16,15 +16,15 @@
   {
     "symbol": "000660.KS",
     "name": "SK하이닉스",
-    "collected_at": "2026-12-13T09:23:15+00:00",
+    "collected_at": "2026-12-14T16:38:57+00:00",
     "decl_date": "2026-10-28",
     "method": "직접",
     "acq_disp": "취득",
     "period_start": "2026-10-29",
     "period_end": "2027-01-28",
     "declared_qty": 14920000.0,
-    "cum_executed_qty": 14050000.0,
-    "cum_executed_pct": 94.17,
-    "cum_executed_amount": 17366517063000.0
+    "cum_executed_qty": 14800000.0,
+    "cum_executed_pct": 99.2,
+    "cum_executed_amount": 18272289332000.0
   }
 ]
