@@ -34228,5 +34228,47 @@
     "date": "2026-12-14",
     "yield": 3.782,
     "collected_at": "2026-12-14T16:38:22+00:00"
+  },
+  {
+    "country": "US",
+    "maturity": "10Y",
+    "date": "2026-12-14",
+    "yield": 4.86,
+    "collected_at": "2026-12-15T13:35:36+00:00"
+  },
+  {
+    "country": "US",
+    "maturity": "30Y",
+    "date": "2026-12-14",
+    "yield": 5.24,
+    "collected_at": "2026-12-15T13:35:36+00:00"
+  },
+  {
+    "country": "JP",
+    "maturity": "10Y",
+    "date": "2026-12-14",
+    "yield": 2.591,
+    "collected_at": "2026-12-15T13:35:40+00:00"
+  },
+  {
+    "country": "JP",
+    "maturity": "30Y",
+    "date": "2026-12-14",
+    "yield": 3.883,
+    "collected_at": "2026-12-15T13:35:40+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "10Y",
+    "date": "2026-12-15",
+    "yield": 3.588,
+    "collected_at": "2026-12-15T13:35:44+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "30Y",
+    "date": "2026-12-15",
+    "yield": 3.778,
+    "collected_at": "2026-12-15T13:35:44+00:00"
   }
 ]
