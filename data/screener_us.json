@@ -3,7 +3,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.4298508,
+      "per": 3.4349775,
       "pbr": 0.73068357,
       "change_percent": -0.303686,
       "market_cap": 11845506048
@@ -19,7 +19,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.019608,
+      "per": 4.8607597,
       "pbr": 1.2824938,
       "change_percent": 9.24609,
       "market_cap": 15188599808
@@ -27,7 +27,7 @@
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 5.554094,
+      "per": 5.578132,
       "pbr": 2.011715,
       "change_percent": -0.725663,
       "market_cap": 60595437568
@@ -51,7 +51,7 @@
     {
       "code": "SYF",
       "name": "SYNCHRONY FINANCIAL",
-      "per": 6.5000005,
+      "per": 6.2693114,
       "pbr": 1.2591195,
       "change_percent": 1.1963000499999998,
       "market_cap": 18702977024
@@ -59,10 +59,18 @@
     {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "per": 6.6461215,
+      "per": 6.660277,
       "pbr": 1.3514856,
       "change_percent": -1.24744,
       "market_cap": 24064593920
+    },
+    {
+      "code": "MPC",
+      "name": "MARATHON PETROLEUM CORP",
+      "per": 6.7459874,
+      "pbr": 4.034196,
+      "change_percent": 1.54191,
+      "market_cap": 92703948800
     },
     {
       "code": "EXE",
@@ -73,12 +81,20 @@
       "market_cap": 18522777600
     },
     {
-      "code": "MPC",
-      "name": "MARATHON PETROLEUM CORP",
-      "per": 6.9243445,
-      "pbr": 4.034196,
-      "change_percent": 1.54191,
-      "market_cap": 92703948800
+      "code": "CF",
+      "name": "CF INDUSTRIES HOLDINGS INC",
+      "per": 7.4344144,
+      "pbr": 2.735127,
+      "change_percent": -0.584688,
+      "market_cap": 15421355008
+    },
+    {
+      "code": "PSX",
+      "name": "PHILLIPS 66",
+      "per": 7.536241,
+      "pbr": 2.6698632,
+      "change_percent": 2.18743,
+      "market_cap": 91659198464
     },
     {
       "code": "VLO",
@@ -89,22 +105,6 @@
       "market_cap": 93002375168
     },
     {
-      "code": "CF",
-      "name": "CF INDUSTRIES HOLDINGS INC",
-      "per": 7.5896325,
-      "pbr": 2.735127,
-      "change_percent": -0.584688,
-      "market_cap": 15421355008
-    },
-    {
-      "code": "PSX",
-      "name": "PHILLIPS 66",
-      "per": 7.679085,
-      "pbr": 2.6698632,
-      "change_percent": 2.18743,
-      "market_cap": 91659198464
-    },
-    {
       "code": "UHS",
       "name": "UNIVERSAL HEALTH SERVICES B",
       "per": 7.89076,
@@ -113,9 +113,17 @@
       "market_cap": 10535923712
     },
     {
+      "code": "LULU",
+      "name": "LULULEMON ATHLETICA INC",
+      "per": 8.001327,
+      "pbr": 2.0942585,
+      "change_percent": 0.038695202,
+      "market_cap": 9766001664
+    },
+    {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.114581,
+      "per": 8.080479,
       "pbr": 1.0091321,
       "change_percent": -0.61253603,
       "market_cap": 14244883456
@@ -123,7 +131,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.201923,
+      "per": 8.098101,
       "pbr": 0.9815504,
       "change_percent": -0.7754970299999999,
       "market_cap": 90870251520
@@ -131,10 +139,18 @@
     {
       "code": "ACGL",
       "name": "ARCH CAPITAL GROUP LTD",
-      "per": 8.228405,
+      "per": 8.100573,
       "pbr": 1.4527884,
       "change_percent": 0.252985,
       "market_cap": 32249796608
+    },
+    {
+      "code": "FSLR",
+      "name": "FIRST SOLAR INC",
+      "per": 8.128397,
+      "pbr": 1.3882687,
+      "change_percent": 1.70055,
+      "market_cap": 15105400832
     },
     {
       "code": "HIG",
@@ -143,22 +159,6 @@
       "pbr": 1.7796402,
       "change_percent": -0.283865,
       "market_cap": 32878475264
-    },
-    {
-      "code": "LULU",
-      "name": "LULULEMON ATHLETICA INC",
-      "per": 8.279506,
-      "pbr": 2.0942585,
-      "change_percent": 0.038695202,
-      "market_cap": 9766001664
-    },
-    {
-      "code": "FSLR",
-      "name": "FIRST SOLAR INC",
-      "per": 8.430714,
-      "pbr": 1.3882687,
-      "change_percent": 1.70055,
-      "market_cap": 15105400832
     }
   ],
   "pbr": [
@@ -189,7 +189,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.4298508,
+      "per": 3.4349775,
       "pbr": 0.73068357,
       "change_percent": -0.303686,
       "market_cap": 11845506048
@@ -221,7 +221,7 @@
     {
       "code": "TFC",
       "name": "TRUIST FINANCIAL CORP",
-      "per": 10.518042,
+      "per": 10.739474,
       "pbr": 0.87245595,
       "change_percent": 1.3409499999999999,
       "market_cap": 48910315520
@@ -237,7 +237,7 @@
     {
       "code": "VICI",
       "name": "VICI PROPERTIES INC",
-      "per": 10.777778,
+      "per": 10.878505,
       "pbr": 0.8835586,
       "change_percent": -0.6402030000000001,
       "market_cap": 25633271808
@@ -253,7 +253,7 @@
     {
       "code": "COF",
       "name": "CAPITAL ONE FINANCIAL CORP",
-      "per": 10.162212,
+      "per": 10.018995,
       "pbr": 0.93462056,
       "change_percent": -0.274465,
       "market_cap": 98356690944
@@ -293,7 +293,7 @@
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 10.781818,
+      "per": 10.981481,
       "pbr": 0.97946376,
       "change_percent": 1.15618,
       "market_cap": 22372438016
@@ -301,7 +301,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.201923,
+      "per": 8.098101,
       "pbr": 0.9815504,
       "change_percent": -0.7754970299999999,
       "market_cap": 90870251520
@@ -309,7 +309,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.114581,
+      "per": 8.080479,
       "pbr": 1.0091321,
       "change_percent": -0.61253603,
       "market_cap": 14244883456
@@ -327,7 +327,7 @@
     {
       "code": "JBL",
       "name": "JABIL INC",
-      "per": 28.973791,
+      "per": 23.386494,
       "pbr": 18.616491,
       "change_percent": 20.988398999999998,
       "market_cap": 29501294592
@@ -343,7 +343,7 @@
     {
       "code": "P",
       "name": "EVERPURE INC A",
-      "per": 140.88373,
+      "per": 139.26437,
       "pbr": 23.949398,
       "change_percent": 11.8847996,
       "market_cap": 40541974528
@@ -367,7 +367,7 @@
     {
       "code": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "per": 12.320227,
+      "per": 12.233556,
       "pbr": 13.914782,
       "change_percent": 11.0614,
       "market_cap": 130189623296
@@ -383,7 +383,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.019608,
+      "per": 4.8607597,
       "pbr": 1.2824938,
       "change_percent": 9.24609,
       "market_cap": 15188599808
@@ -391,7 +391,7 @@
     {
       "code": "FLEX",
       "name": "FLEX LTD",
-      "per": 29.110716,
+      "per": 29.320145,
       "pbr": 5.1857743,
       "change_percent": 9.14569,
       "market_cap": 30114750464
@@ -415,7 +415,7 @@
     {
       "code": "DELL",
       "name": "DELL TECHNOLOGIES  C",
-      "per": 13.290774,
+      "per": 13.604554,
       "pbr": null,
       "change_percent": 8.179691,
       "market_cap": 201213837312
@@ -447,7 +447,7 @@
     {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "per": 10.734903,
+      "per": 10.786896,
       "pbr": 6.553249,
       "change_percent": 7.87476,
       "market_cap": 909978894336
@@ -455,7 +455,7 @@
     {
       "code": "BE",
       "name": "BLOOM ENERGY CORP  A",
-      "per": 109.10227,
+      "per": 116.37576,
       "pbr": 29.360857,
       "change_percent": 7.77952,
       "market_cap": 56772001792
@@ -490,7 +490,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.4298508,
+      "per": 3.4349775,
       "pbr": 0.73068357,
       "change_percent": -0.303686,
       "market_cap": 11845506048
@@ -506,7 +506,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.114581,
+      "per": 8.080479,
       "pbr": 1.0091321,
       "change_percent": -0.61253603,
       "market_cap": 14244883456
@@ -514,7 +514,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.201923,
+      "per": 8.098101,
       "pbr": 0.9815504,
       "change_percent": -0.7754970299999999,
       "market_cap": 90870251520
@@ -524,7 +524,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.019608,
+      "per": 4.8607597,
       "pbr": 1.2824938,
       "change_percent": 9.24609,
       "market_cap": 15188599808
@@ -539,5 +539,5 @@
     }
   ],
   "pbr_rise": [],
-  "generated_at": "2026-12-17T01:15:19+00:00"
+  "generated_at": "2026-12-17T07:57:32+00:00"
 }
