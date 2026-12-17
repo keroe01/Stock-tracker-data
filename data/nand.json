@@ -4606,5 +4606,41 @@
     "change_percent": 0.63,
     "date": "2026-12-16",
     "collected_at": "2026-12-16T06:51:45+00:00"
+  },
+  {
+    "item": "SLC 2Gb 256MBx8",
+    "daily_high": 4.75,
+    "daily_low": 4.4,
+    "session_avg": 4.59,
+    "change_percent": -0.11,
+    "date": "2026-12-17",
+    "collected_at": "2026-12-17T01:13:52+00:00"
+  },
+  {
+    "item": "SLC 1Gb 128MBx8",
+    "daily_high": 3.65,
+    "daily_low": 2.9,
+    "session_avg": 3.338,
+    "change_percent": 0.0,
+    "date": "2026-12-17",
+    "collected_at": "2026-12-17T01:13:52+00:00"
+  },
+  {
+    "item": "MLC 64Gb 8GBx8",
+    "daily_high": 55.0,
+    "daily_low": 42.3,
+    "session_avg": 45.087,
+    "change_percent": 0.41,
+    "date": "2026-12-17",
+    "collected_at": "2026-12-17T01:13:52+00:00"
+  },
+  {
+    "item": "MLC 32Gb 4GBx8",
+    "daily_high": 24.0,
+    "daily_low": 20.6,
+    "session_avg": 21.2,
+    "change_percent": 0.63,
+    "date": "2026-12-17",
+    "collected_at": "2026-12-17T01:13:52+00:00"
   }
 ]
