@@ -9,6 +9,14 @@
       "market_cap": 109904306176
     },
     {
+      "code": "MU",
+      "name": "Micron Technology",
+      "per": 7.755818,
+      "pbr": 7.0274625,
+      "change_percent": 7.23631,
+      "market_cap": 975827828736
+    },
+    {
       "code": "CMCSA",
       "name": "Comcast",
       "per": 8.082278,
@@ -57,14 +65,6 @@
       "market_cap": 78793539584
     },
     {
-      "code": "MU",
-      "name": "Micron Technology",
-      "per": 11.567469,
-      "pbr": 7.0274625,
-      "change_percent": 7.23631,
-      "market_cap": 975827828736
-    },
-    {
       "code": "QCOM",
       "name": "Qualcomm",
       "per": 13.229134,
@@ -107,10 +107,18 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.089682,
+      "per": 15.416749,
       "pbr": 2.9536788,
       "change_percent": 1.56422,
       "market_cap": 165754961920
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 15.557823,
+      "pbr": 2.255313,
+      "change_percent": 3.04123,
+      "market_cap": 45423411200
     },
     {
       "code": "INTU",
@@ -119,14 +127,6 @@
       "pbr": 3.9754524,
       "change_percent": 1.5302401,
       "market_cap": 72195874816
-    },
-    {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 15.718213,
-      "pbr": 2.255313,
-      "change_percent": 3.04123,
-      "market_cap": 45423411200
     },
     {
       "code": "BKNG",
@@ -229,7 +229,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.718213,
+      "per": 15.557823,
       "pbr": 2.255313,
       "change_percent": 3.04123,
       "market_cap": 45423411200
@@ -293,7 +293,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.089682,
+      "per": 15.416749,
       "pbr": 2.9536788,
       "change_percent": 1.56422,
       "market_cap": 165754961920
@@ -309,7 +309,7 @@
     {
       "code": "MDLZ",
       "name": "Mondelez International",
-      "per": 19.753942,
+      "per": 19.630093,
       "pbr": 2.989307,
       "change_percent": 0.047929,
       "market_cap": 79266791424
@@ -317,7 +317,7 @@
     {
       "code": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "per": 22.628645,
+      "per": 22.091497,
       "pbr": 3.065709,
       "change_percent": 0.117352,
       "market_cap": 105901637632
@@ -375,8 +375,8 @@
     {
       "code": "MRVL",
       "name": "Marvell Technology",
-      "per": 54.871117,
-      "pbr": 10.462783,
+      "per": 110.42812,
+      "pbr": 8.136916,
       "change_percent": 11.017901,
       "market_cap": 159012601856
     },
@@ -455,7 +455,7 @@
     {
       "code": "NXPI",
       "name": "NXP Semiconductors",
-      "per": 21.460268,
+      "per": 21.359436,
       "pbr": 5.6874766,
       "change_percent": 7.955360000000001,
       "market_cap": 68749975552
@@ -471,7 +471,7 @@
     {
       "code": "KLAC",
       "name": "KLA Corporation",
-      "per": 37.9198,
+      "per": 38.015076,
       "pbr": 30.22977,
       "change_percent": 7.3735,
       "market_cap": 197138219008
@@ -514,7 +514,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.089682,
+      "per": 15.416749,
       "pbr": 2.9536788,
       "change_percent": 1.56422,
       "market_cap": 165754961920
@@ -522,7 +522,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.718213,
+      "per": 15.557823,
       "pbr": 2.255313,
       "change_percent": 3.04123,
       "market_cap": 45423411200
@@ -572,5 +572,5 @@
       "market_cap": 311405838336
     }
   ],
-  "generated_at": "2026-12-18T01:07:49+00:00"
+  "generated_at": "2026-12-18T07:35:28+00:00"
 }

@@ -3,7 +3,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.5791044,
+      "per": 3.5844543,
       "pbr": 0.7624801,
       "change_percent": 4.3516103,
       "market_cap": 12360976384
@@ -19,7 +19,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.542484,
+      "per": 5.367089,
       "pbr": 1.4160869,
       "change_percent": 10.416701,
       "market_cap": 16770745344
@@ -27,7 +27,7 @@
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 5.7149014,
+      "per": 5.7396355,
       "pbr": 2.0699599,
       "change_percent": 2.8952898,
       "market_cap": 62349852672
@@ -59,7 +59,7 @@
     {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "per": 6.730075,
+      "per": 6.744409,
       "pbr": 1.3685576,
       "change_percent": 1.2631900999999999,
       "market_cap": 24368576512
@@ -83,7 +83,7 @@
     {
       "code": "CF",
       "name": "CF INDUSTRIES HOLDINGS INC",
-      "per": 7.708423,
+      "per": 7.5507755,
       "pbr": 2.7779365,
       "change_percent": 1.5651701,
       "market_cap": 15662725120
@@ -95,6 +95,14 @@
       "pbr": 2.7432623,
       "change_percent": 2.74917,
       "market_cap": 94179065856
+    },
+    {
+      "code": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "per": 7.755818,
+      "pbr": 7.0274625,
+      "change_percent": 7.23631,
+      "market_cap": 975827828736
     },
     {
       "code": "UHS",
@@ -121,20 +129,20 @@
       "market_cap": 90692698112
     },
     {
+      "code": "EG",
+      "name": "EVEREST GROUP LTD",
+      "per": 8.124816,
+      "pbr": 1.0146692,
+      "change_percent": 0.548697,
+      "market_cap": 14323045376
+    },
+    {
       "code": "ACGL",
       "name": "ARCH CAPITAL GROUP LTD",
       "per": 8.152903,
       "pbr": 1.4621735,
       "change_percent": 0.646007,
       "market_cap": 32458131456
-    },
-    {
-      "code": "EG",
-      "name": "EVEREST GROUP LTD",
-      "per": 8.159105,
-      "pbr": 1.0146692,
-      "change_percent": 0.548697,
-      "market_cap": 14323045376
     },
     {
       "code": "LULU",
@@ -151,14 +159,6 @@
       "pbr": 1.7944043,
       "change_percent": 0.829609,
       "market_cap": 33151238144
-    },
-    {
-      "code": "MKC",
-      "name": "MCCORMICK + CO NON VTG SHRS",
-      "per": 8.499096,
-      "pbr": 1.8057476,
-      "change_percent": 0.19185699,
-      "market_cap": 12646030336
     }
   ],
   "pbr": [
@@ -189,7 +189,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.5791044,
+      "per": 3.5844543,
       "pbr": 0.7624801,
       "change_percent": 4.3516103,
       "market_cap": 12360976384
@@ -229,7 +229,7 @@
     {
       "code": "VICI",
       "name": "VICI PROPERTIES INC",
-      "per": 10.925925,
+      "per": 11.028037,
       "pbr": 0.8957037,
       "change_percent": 1.3745699999999998,
       "market_cap": 25985619968
@@ -245,7 +245,7 @@
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.635559,
+      "per": 10.552631,
       "pbr": 0.9365106,
       "change_percent": 2.66452,
       "market_cap": 179208978432
@@ -261,7 +261,7 @@
     {
       "code": "COF",
       "name": "CAPITAL ONE FINANCIAL CORP",
-      "per": 10.520199,
+      "per": 10.371937,
       "pbr": 0.9675447,
       "change_percent": 3.5227302000000003,
       "market_cap": 101821521920
@@ -309,7 +309,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.159105,
+      "per": 8.124816,
       "pbr": 1.0146692,
       "change_percent": 0.548697,
       "market_cap": 14323045376
@@ -367,8 +367,8 @@
     {
       "code": "MRVL",
       "name": "MARVELL TECHNOLOGY INC",
-      "per": 54.871117,
-      "pbr": 10.462783,
+      "per": 110.42812,
+      "pbr": 8.136916,
       "change_percent": 11.017901,
       "market_cap": 159012601856
     },
@@ -407,7 +407,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.542484,
+      "per": 5.367089,
       "pbr": 1.4160869,
       "change_percent": 10.416701,
       "market_cap": 16770745344
@@ -423,7 +423,7 @@
     {
       "code": "ON",
       "name": "ON SEMICONDUCTOR",
-      "per": 42.650604,
+      "per": 41.89349,
       "pbr": 3.6449754,
       "change_percent": 9.5127605,
       "market_cap": 27561342976
@@ -447,7 +447,7 @@
     {
       "code": "DELL",
       "name": "DELL TECHNOLOGIES  C",
-      "per": 14.405272,
+      "per": 14.745363,
       "pbr": null,
       "change_percent": 8.3855,
       "market_cap": 218086621184
@@ -471,7 +471,7 @@
     {
       "code": "NXPI",
       "name": "NXP SEMICONDUCTORS NV",
-      "per": 21.460268,
+      "per": 21.359436,
       "pbr": 5.6874766,
       "change_percent": 7.955360000000001,
       "market_cap": 68749975552
@@ -490,7 +490,7 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.5791044,
+      "per": 3.5844543,
       "pbr": 0.7624801,
       "change_percent": 4.3516103,
       "market_cap": 12360976384
@@ -514,7 +514,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.159105,
+      "per": 8.124816,
       "pbr": 1.0146692,
       "change_percent": 0.548697,
       "market_cap": 14323045376
@@ -524,7 +524,7 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.542484,
+      "per": 5.367089,
       "pbr": 1.4160869,
       "change_percent": 10.416701,
       "market_cap": 16770745344
@@ -540,5 +540,5 @@
       "market_cap": 42623680512
     }
   ],
-  "generated_at": "2026-12-18T01:07:48+00:00"
+  "generated_at": "2026-12-18T07:35:28+00:00"
 }
