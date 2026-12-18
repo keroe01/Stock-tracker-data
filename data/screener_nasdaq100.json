@@ -3,162 +3,162 @@
     {
       "code": "SNDK",
       "name": "Sandisk",
-      "per": 5.7161126,
-      "pbr": 5.6794357,
-      "change_percent": -7.405490400000001,
-      "market_cap": 101765349376
+      "per": 5.728906,
+      "pbr": 5.6921477,
+      "change_percent": -7.198244,
+      "market_cap": 101993127936
     },
     {
       "code": "MU",
       "name": "Micron Technology",
-      "per": 7.1754913,
-      "pbr": 6.5016346,
-      "change_percent": -7.482469999999999,
-      "market_cap": 902811811840
+      "per": 7.2366085,
+      "pbr": 6.557012,
+      "change_percent": -6.694452500000001,
+      "market_cap": 910501478400
     },
     {
       "code": "CMCSA",
       "name": "Comcast",
-      "per": 8.115506,
-      "pbr": 0.98366004,
-      "change_percent": 0.411118,
-      "market_cap": 91065556992
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
     },
     {
       "code": "ALNY",
       "name": "Alnylam Pharmaceuticals",
-      "per": 8.648232,
-      "pbr": 6.360884,
-      "change_percent": 0.0087603024,
-      "market_cap": 22934800384
+      "per": 8.737374,
+      "pbr": 6.426449,
+      "change_percent": 1.0400227,
+      "market_cap": 23171201024
     },
     {
       "code": "PDD",
       "name": "PDD Holdings",
-      "per": 9.455348,
-      "pbr": 1.6950111,
-      "change_percent": -0.61388635,
-      "market_cap": 122070482944
+      "per": 9.683573,
+      "pbr": 1.7359238,
+      "change_percent": 1.7846806,
+      "market_cap": 125016915968
     },
     {
       "code": "PYPL",
       "name": "PayPal",
-      "per": 10.379771,
-      "pbr": 2.3366413,
-      "change_percent": 0.27654446,
-      "market_cap": 45179506688
-    },
-    {
-      "code": "HON",
-      "name": "Honeywell Technologies",
-      "per": 11.006941,
-      "pbr": 3.1430147,
-      "change_percent": 0.40703444,
-      "market_cap": 70456762368
+      "per": 10.578245,
+      "pbr": 2.3813205,
+      "change_percent": 2.1939501,
+      "market_cap": 46043389952
     },
     {
       "code": "ADBE",
       "name": "Adobe Inc.",
-      "per": 11.081281,
-      "pbr": 6.442687,
-      "change_percent": 0.0024721576,
-      "market_cap": 78795489280
+      "per": 11.22058,
+      "pbr": 6.5236764,
+      "change_percent": 1.2595718,
+      "market_cap": 79786000384
     },
     {
-      "code": "QCOM",
-      "name": "Qualcomm",
-      "per": 13.016536,
-      "pbr": 5.8291903,
-      "change_percent": -1.6070452999999998,
-      "market_cap": 176881696768
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 11.249876,
+      "pbr": 3.2123847,
+      "change_percent": 2.6231299999999997,
+      "market_cap": 72011825152
     },
     {
       "code": "WDC",
       "name": "Western Digital",
-      "per": 13.20313,
-      "pbr": 15.017603,
-      "change_percent": -1.2265655,
-      "market_cap": 140507840512
+      "per": 12.706296,
+      "pbr": 14.45249,
+      "change_percent": -4.9443487,
+      "market_cap": 135220535296
+    },
+    {
+      "code": "QCOM",
+      "name": "Qualcomm",
+      "per": 13.35748,
+      "pbr": 5.9818754,
+      "change_percent": 0.9701833,
+      "market_cap": 181514797056
     },
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 14.248564,
-      "pbr": 5.086306,
-      "change_percent": -0.8827138999999999,
-      "market_cap": 3354540638208
+      "per": 14.555092,
+      "pbr": 5.195728,
+      "change_percent": 1.2495922,
+      "market_cap": 3426706522112
     },
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.(Class A)",
-      "per": 14.48316,
-      "pbr": 5.17005,
-      "change_percent": -0.9172279999999999,
-      "market_cap": 3409771757568
+      "per": 14.780679,
+      "pbr": 5.276255,
+      "change_percent": 1.1181674000000001,
+      "market_cap": 3479816372224
     },
     {
       "code": "NVDA",
       "name": "Nvidia",
-      "per": 14.634801,
-      "pbr": 12.294712,
-      "change_percent": -1.1032912000000001,
-      "market_cap": 3269999984640
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
-    },
-    {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 15.841924,
-      "pbr": 2.2730634,
-      "change_percent": 0.7870502999999999,
-      "market_cap": 45780914176
+      "per": 15.049494,
+      "pbr": 12.643097,
+      "change_percent": 1.6990660000000002,
+      "market_cap": 3362658975744
     },
     {
       "code": "INTU",
       "name": "Intuit",
-      "per": 15.880478,
-      "pbr": 4.0479918,
-      "change_percent": 1.8253503,
-      "market_cap": 73513213952
+      "per": 15.78856,
+      "pbr": 4.024562,
+      "change_percent": 1.2356644,
+      "market_cap": 73087721472
     },
     {
-      "code": "BKNG",
-      "name": "Booking Holdings",
-      "per": 16.229391,
-      "pbr": null,
-      "change_percent": 0.9614653000000001,
-      "market_cap": 111283732480
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     },
     {
       "code": "GEHC",
       "name": "GE HealthCare",
-      "per": 16.283297,
-      "pbr": 2.9984038,
-      "change_percent": 0.37779214,
-      "market_cap": 34823655424
+      "per": 16.520084,
+      "pbr": 3.0420055,
+      "change_percent": 1.8376071,
+      "market_cap": 35330048000
+    },
+    {
+      "code": "BKNG",
+      "name": "Booking Holdings",
+      "per": 16.630152,
+      "pbr": null,
+      "change_percent": 3.4545544999999995,
+      "market_cap": 114031714304
     },
     {
       "code": "EXC",
       "name": "Exelon",
-      "per": 16.740234,
-      "pbr": 1.4718711,
-      "change_percent": -0.9818626,
-      "market_cap": 44350496768
+      "per": 16.90625,
+      "pbr": 1.486468,
+      "change_percent": 0.0,
+      "market_cap": 44790329344
     },
     {
       "code": "PEP",
       "name": "PepsiCo",
-      "per": 17.308805,
-      "pbr": 8.419812,
-      "change_percent": 0.8316806,
-      "market_cap": 187519991808
+      "per": 17.479874,
+      "pbr": 8.503028,
+      "change_percent": 1.828237,
+      "market_cap": 189373317120
     }
   ],
   "pbr": [
@@ -166,444 +166,468 @@
       "code": "MSTR",
       "name": "MicroStrategy",
       "per": null,
-      "pbr": 0.43152133,
-      "change_percent": -3.5799313,
-      "market_cap": 24698198016
+      "pbr": 0.44388965,
+      "change_percent": -0.81632575,
+      "market_cap": 25406101504
     },
     {
       "code": "CMCSA",
       "name": "Comcast",
-      "per": 8.115506,
-      "pbr": 0.98366004,
-      "change_percent": 0.411118,
-      "market_cap": 91065556992
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
     },
     {
       "code": "FANG",
       "name": "Diamondback Energy",
-      "per": 22.483849,
-      "pbr": 1.1971663,
-      "change_percent": 0.33935201000000004,
-      "market_cap": 46636380160
+      "per": 22.717361,
+      "pbr": 1.2095999,
+      "change_percent": 1.3814569,
+      "market_cap": 47120736256
     },
     {
       "code": "EXC",
       "name": "Exelon",
-      "per": 16.740234,
-      "pbr": 1.4718711,
-      "change_percent": -0.9818626,
-      "market_cap": 44350496768
+      "per": 16.90625,
+      "pbr": 1.486468,
+      "change_percent": 0.0,
+      "market_cap": 44790329344
     },
     {
       "code": "PDD",
       "name": "PDD Holdings",
-      "per": 9.455348,
-      "pbr": 1.6950111,
-      "change_percent": -0.61388635,
-      "market_cap": 122070482944
+      "per": 9.683573,
+      "pbr": 1.7359238,
+      "change_percent": 1.7846806,
+      "market_cap": 125016915968
     },
     {
       "code": "KDP",
       "name": "Keurig Dr Pepper",
-      "per": 29.48198,
-      "pbr": 1.7515923,
-      "change_percent": -0.16778616999999998,
-      "market_cap": 46718697472
+      "per": 30.13063,
+      "pbr": 1.79013,
+      "change_percent": 2.028679,
+      "market_cap": 47746580480
     },
     {
       "code": "XEL",
       "name": "Xcel Energy",
-      "per": 18.095572,
-      "pbr": 1.933403,
-      "change_percent": 0.090252317,
-      "market_cap": 49828708352
+      "per": 18.147343,
+      "pbr": 1.9389344,
+      "change_percent": 0.37661036,
+      "market_cap": 49971269632
     },
     {
       "code": "AEP",
       "name": "American Electric Power",
-      "per": 20.111113,
-      "pbr": 2.04479,
-      "change_percent": -0.37234828,
-      "market_cap": 67020304384
+      "per": 20.242647,
+      "pbr": 2.058164,
+      "change_percent": 0.27926276,
+      "market_cap": 67458646016
     },
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.841924,
-      "pbr": 2.2730634,
-      "change_percent": 0.7870502999999999,
-      "market_cap": 45780914176
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     },
     {
       "code": "ROP",
       "name": "Roper Technologies",
-      "per": 17.801346,
-      "pbr": 2.322798,
-      "change_percent": 0.992318,
-      "market_cap": 44550549504
+      "per": 18.087456,
+      "pbr": 2.3601308,
+      "change_percent": 2.6143337,
+      "market_cap": 45266583552
     },
     {
       "code": "PYPL",
       "name": "PayPal",
-      "per": 10.379771,
-      "pbr": 2.3366413,
-      "change_percent": 0.27654446,
-      "market_cap": 45179506688
+      "per": 10.578245,
+      "pbr": 2.3813205,
+      "change_percent": 2.1939501,
+      "market_cap": 46043389952
     },
     {
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.495058,
-      "change_percent": 2.3646727,
-      "market_cap": 30684456960
+      "pbr": 2.5136352,
+      "change_percent": 3.1268369999999996,
+      "market_cap": 30912919552
     },
     {
       "code": "PCAR",
       "name": "Paccar",
-      "per": 19.364506,
-      "pbr": 2.552319,
-      "change_percent": 0.0098582066,
-      "market_cap": 53424496640
+      "per": 19.838741,
+      "pbr": 2.6148255,
+      "change_percent": 2.4591,
+      "market_cap": 54732865536
     },
     {
       "code": "INTC",
       "name": "Intel",
       "per": null,
-      "pbr": 2.6368928,
-      "change_percent": -2.6035022000000003,
-      "market_cap": 303300444160
+      "pbr": 2.691419,
+      "change_percent": -0.5888398,
+      "market_cap": 309572173824
     },
     {
       "code": "CEG",
       "name": "Constellation Energy",
-      "per": 21.727493,
-      "pbr": 2.9052196,
-      "change_percent": 0.8445635,
-      "market_cap": 95036268544
+      "per": 22.024117,
+      "pbr": 2.9448817,
+      "change_percent": 2.2199053,
+      "market_cap": 96333701120
     },
     {
       "code": "SNPS",
       "name": "Synopsys",
-      "per": 115.88065,
-      "pbr": 2.9643822,
-      "change_percent": 0.4110076,
-      "market_cap": 90741243904
+      "per": 117.13503,
+      "pbr": 2.9964707,
+      "change_percent": 1.4979297,
+      "market_cap": 91723489280
     },
     {
       "code": "MDLZ",
       "name": "Mondelez International",
-      "per": 19.771292,
-      "pbr": 2.9919324,
-      "change_percent": 0.087831856,
-      "market_cap": 79336415232
+      "per": 19.888012,
+      "pbr": 3.0095952,
+      "change_percent": 0.6786957,
+      "market_cap": 79804776448
     },
     {
       "code": "GEHC",
       "name": "GE HealthCare",
-      "per": 16.283297,
-      "pbr": 2.9984038,
-      "change_percent": 0.37779214,
-      "market_cap": 34823655424
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "per": 16.520084,
+      "pbr": 3.0420055,
+      "change_percent": 1.8376071,
+      "market_cap": 35330048000
     },
     {
       "code": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "per": 22.601347,
-      "pbr": 3.0620108,
-      "change_percent": -0.12063702999999999,
-      "market_cap": 105773883392
+      "per": 22.820513,
+      "pbr": 3.0917032,
+      "change_percent": 0.8478934,
+      "market_cap": 106799570944
+    },
+    {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
     }
   ],
   "rise": [
     {
-      "code": "AXON",
-      "name": "Axon Enterprise",
-      "per": 140.18329,
-      "pbr": 9.432293,
-      "change_percent": 5.1518332000000004,
-      "market_cap": 35502219264
-    },
-    {
-      "code": "PANW",
-      "name": "Palo Alto Networks",
-      "per": 859.4562,
-      "pbr": 13.996858,
-      "change_percent": 5.128871,
-      "market_cap": 402199707648
-    },
-    {
-      "code": "CRWD",
-      "name": "CrowdStrike",
-      "per": 2102.6667,
-      "pbr": 43.981174,
-      "change_percent": 4.6599526000000004,
-      "market_cap": 260040130560
-    },
-    {
-      "code": "FTNT",
-      "name": "Fortinet",
-      "per": 61.09314,
-      "pbr": 61.11311,
-      "change_percent": 4.1592445,
-      "market_cap": 137350324224
+      "code": "APP",
+      "name": "AppLovin",
+      "per": 33.34882,
+      "pbr": 49.741863,
+      "change_percent": 10.034661,
+      "market_cap": 164080631808
     },
     {
       "code": "CRWV",
       "name": "CoreWeave",
       "per": null,
-      "pbr": 7.342299,
-      "change_percent": 3.3555515000000002,
-      "market_cap": 30038138880
+      "pbr": 7.6022024,
+      "change_percent": 7.014142,
+      "market_cap": 31101431808
     },
     {
-      "code": "ADSK",
-      "name": "Autodesk",
-      "per": 25.441477,
-      "pbr": 12.193507,
-      "change_percent": 2.4504626000000003,
-      "market_cap": 46568079360
+      "code": "AXON",
+      "name": "Axon Enterprise",
+      "per": 141.50804,
+      "pbr": 9.521429,
+      "change_percent": 6.145537,
+      "market_cap": 35837722624
+    },
+    {
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "per": 2131.25,
+      "pbr": 44.57905,
+      "change_percent": 6.076314,
+      "market_cap": 263575060480
+    },
+    {
+      "code": "FTNT",
+      "name": "Fortinet",
+      "per": 61.931374,
+      "pbr": 61.951614,
+      "change_percent": 5.588366000000001,
+      "market_cap": 139234836480
+    },
+    {
+      "code": "RKLB",
+      "name": "Rocket Lab",
+      "per": null,
+      "pbr": 6.5859,
+      "change_percent": 5.3511906,
+      "market_cap": 40234852352
+    },
+    {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
+    },
+    {
+      "code": "PLTR",
+      "name": "Palantir Technologies",
+      "per": 133.96053,
+      "pbr": 43.685905,
+      "change_percent": 4.5277167,
+      "market_cap": 490621894656
+    },
+    {
+      "code": "PANW",
+      "name": "Palo Alto Networks",
+      "per": 853.2983,
+      "pbr": 13.896571,
+      "change_percent": 4.3756336,
+      "market_cap": 399317991424
+    },
+    {
+      "code": "CSCO",
+      "name": "Cisco",
+      "per": 34.702126,
+      "pbr": 9.948914,
+      "change_percent": 4.2006027,
+      "market_cap": 514410610688
+    },
+    {
+      "code": "CMCSA",
+      "name": "Comcast",
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
+    },
+    {
+      "code": "BKNG",
+      "name": "Booking Holdings",
+      "per": 16.630152,
+      "pbr": null,
+      "change_percent": 3.4545544999999995,
+      "market_cap": 114031714304
+    },
+    {
+      "code": "TSLA",
+      "name": "Tesla, Inc.",
+      "per": 432.13336,
+      "pbr": 17.217993,
+      "change_percent": 3.4277394,
+      "market_cap": 1537306656768
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     },
     {
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.495058,
-      "change_percent": 2.3646727,
-      "market_cap": 30684456960
+      "pbr": 2.5136352,
+      "change_percent": 3.1268369999999996,
+      "market_cap": 30912919552
     },
     {
-      "code": "INTU",
-      "name": "Intuit",
-      "per": 15.880478,
-      "pbr": 4.0479918,
-      "change_percent": 1.8253503,
-      "market_cap": 73513213952
+      "code": "MSFT",
+      "name": "Microsoft",
+      "per": 23.638304,
+      "pbr": 7.1492147,
+      "change_percent": 3.1215617,
+      "market_cap": 3363397173248
     },
     {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "code": "ASML",
+      "name": "ASML Holding",
+      "per": 35.478527,
+      "pbr": 1234.3851,
+      "change_percent": 2.9646458,
+      "market_cap": 554072670208
     },
     {
-      "code": "TRI",
-      "name": "Thomson Reuters",
-      "per": 30.904907,
-      "pbr": 3.890863,
-      "change_percent": 1.521566,
-      "market_cap": 43670982656
+      "code": "AAPL",
+      "name": "Apple Inc.",
+      "per": 37.598,
+      "pbr": 43.77415,
+      "change_percent": 2.7073460000000003,
+      "market_cap": 4906500489216
     },
     {
-      "code": "CSCO",
-      "name": "Cisco",
-      "per": 33.787235,
-      "pbr": 9.686619,
-      "change_percent": 1.4534418,
-      "market_cap": 500848623616
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 11.249876,
+      "pbr": 3.2123847,
+      "change_percent": 2.6231299999999997,
+      "market_cap": 72011825152
     },
     {
-      "code": "DDOG",
-      "name": "Datadog",
-      "per": 282.6389,
-      "pbr": 15.579543,
-      "change_percent": 1.1280645,
-      "market_cap": 73472163840
-    },
-    {
-      "code": "ODFL",
-      "name": "Old Dominion Freight Line",
-      "per": 30.413822,
-      "pbr": 7.4928126,
-      "change_percent": 1.0287489,
-      "market_cap": 34904186880
-    },
-    {
-      "code": "ROP",
-      "name": "Roper Technologies",
-      "per": 17.801346,
-      "pbr": 2.322798,
-      "change_percent": 0.992318,
-      "market_cap": 44550549504
-    },
-    {
-      "code": "BKNG",
-      "name": "Booking Holdings",
-      "per": 16.229391,
-      "pbr": null,
-      "change_percent": 0.9614653000000001,
-      "market_cap": 111283732480
-    },
-    {
-      "code": "PAYX",
-      "name": "Paychex",
-      "per": 21.60119,
-      "pbr": 10.459218,
-      "change_percent": 0.9551247,
-      "market_cap": 38755594240
-    },
-    {
-      "code": "META",
-      "name": "Meta Platforms",
-      "per": 24.234392,
-      "pbr": 6.6653843,
-      "change_percent": 0.9249801,
-      "market_cap": 1815723638784
-    },
-    {
-      "code": "DASH",
-      "name": "DoorDash",
-      "per": 71.11618,
-      "pbr": 6.971891,
-      "change_percent": 0.8532405,
-      "market_cap": 74722066432
-    },
-    {
-      "code": "CEG",
-      "name": "Constellation Energy",
-      "per": 21.727493,
-      "pbr": 2.9052196,
-      "change_percent": 0.8445635,
-      "market_cap": 95036268544
-    },
-    {
-      "code": "PEP",
-      "name": "PepsiCo",
-      "per": 17.308805,
-      "pbr": 8.419812,
-      "change_percent": 0.8316806,
-      "market_cap": 187519991808
+      "code": "TXN",
+      "name": "Texas Instruments",
+      "per": 38.714653,
+      "pbr": 14.220581,
+      "change_percent": 2.616194,
+      "market_cap": 272751296512
     }
   ],
   "triple": [
     {
+      "code": "CMCSA",
+      "name": "Comcast",
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
+    },
+    {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     }
   ],
   "per_pbr": [
     {
       "code": "CMCSA",
       "name": "Comcast",
-      "per": 8.115506,
-      "pbr": 0.98366004,
-      "change_percent": 0.411118,
-      "market_cap": 91065556992
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
     },
     {
       "code": "PDD",
       "name": "PDD Holdings",
-      "per": 9.455348,
-      "pbr": 1.6950111,
-      "change_percent": -0.61388635,
-      "market_cap": 122070482944
+      "per": 9.683573,
+      "pbr": 1.7359238,
+      "change_percent": 1.7846806,
+      "market_cap": 125016915968
     },
     {
       "code": "PYPL",
       "name": "PayPal",
-      "per": 10.379771,
-      "pbr": 2.3366413,
-      "change_percent": 0.27654446,
-      "market_cap": 45179506688
+      "per": 10.578245,
+      "pbr": 2.3813205,
+      "change_percent": 2.1939501,
+      "market_cap": 46043389952
     },
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
     },
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.841924,
-      "pbr": 2.2730634,
-      "change_percent": 0.7870502999999999,
-      "market_cap": 45780914176
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     }
   ],
   "per_rise": [
     {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "code": "CMCSA",
+      "name": "Comcast",
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
     },
     {
-      "code": "INTU",
-      "name": "Intuit",
-      "per": 15.880478,
-      "pbr": 4.0479918,
-      "change_percent": 1.8253503,
-      "market_cap": 73513213952
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 11.249876,
+      "pbr": 3.2123847,
+      "change_percent": 2.6231299999999997,
+      "market_cap": 72011825152
+    },
+    {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     },
     {
       "code": "BKNG",
       "name": "Booking Holdings",
-      "per": 16.229391,
+      "per": 16.630152,
       "pbr": null,
-      "change_percent": 0.9614653000000001,
-      "market_cap": 111283732480
-    },
-    {
-      "code": "PEP",
-      "name": "PepsiCo",
-      "per": 17.308805,
-      "pbr": 8.419812,
-      "change_percent": 0.8316806,
-      "market_cap": 187519991808
+      "change_percent": 3.4545544999999995,
+      "market_cap": 114031714304
     }
   ],
   "pbr_rise": [
     {
-      "code": "ROP",
-      "name": "Roper Technologies",
-      "per": 17.801346,
-      "pbr": 2.322798,
-      "change_percent": 0.992318,
-      "market_cap": 44550549504
+      "code": "CMCSA",
+      "name": "Comcast",
+      "per": 8.411392,
+      "pbr": 1.0195236,
+      "change_percent": 4.0712427,
+      "market_cap": 94385741824
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.23883,
+      "pbr": 2.3300133,
+      "change_percent": 3.3121980000000004,
+      "market_cap": 46927925248
     },
     {
       "code": "NBIS",
       "name": "Nebius Group",
       "per": null,
-      "pbr": 2.495058,
-      "change_percent": 2.3646727,
-      "market_cap": 30684456960
-    },
-    {
-      "code": "CEG",
-      "name": "Constellation Energy",
-      "per": 21.727493,
-      "pbr": 2.9052196,
-      "change_percent": 0.8445635,
-      "market_cap": 95036268544
+      "pbr": 2.5136352,
+      "change_percent": 3.1268369999999996,
+      "market_cap": 30912919552
     },
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 15.352942,
-      "pbr": 3.0052097,
-      "change_percent": 1.7446389999999998,
-      "market_cap": 168646787072
+      "per": 15.809065,
+      "pbr": 3.094492,
+      "change_percent": 4.767387,
+      "market_cap": 173657145344
     }
   ],
-  "generated_at": "2026-12-18T14:33:08+00:00"
+  "generated_at": "2026-12-18T20:15:50+00:00"
 }
