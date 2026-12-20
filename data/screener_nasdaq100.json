@@ -12,7 +12,7 @@
       "code": "MU",
       "name": "Micron Technology",
       "per": 7.755795,
-      "pbr": 4.964385,
+      "pbr": 4.9687595,
       "change_percent": -6.215326999999999,
       "market_cap": 911726346240
     },
@@ -105,20 +105,20 @@
       "market_cap": 3389279961088
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 15.733334,
-      "pbr": 2.3273015,
-      "change_percent": 3.1919524,
-      "market_cap": 46873305088
-    },
-    {
       "code": "INTU",
       "name": "Intuit",
       "per": 15.808765,
       "pbr": 4.029712,
       "change_percent": 1.3648715,
       "market_cap": 73181249536
+    },
+    {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.907426,
+      "pbr": 3.1137455,
+      "change_percent": 5.41923,
+      "market_cap": 174737604608
     },
     {
       "code": "BKNG",
@@ -129,20 +129,20 @@
       "market_cap": 113949908992
     },
     {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.21993,
+      "pbr": 2.3273015,
+      "change_percent": 3.1919524,
+      "market_cap": 46873305088
+    },
+    {
       "code": "GEHC",
       "name": "GE HealthCare",
       "per": 16.233332,
       "pbr": 3.0334408,
       "change_percent": 1.5508859,
       "market_cap": 35230576640
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
     },
     {
       "code": "EXC",
@@ -181,7 +181,7 @@
     {
       "code": "FANG",
       "name": "Diamondback Energy",
-      "per": 22.86003,
+      "per": 22.407652,
       "pbr": 1.2171962,
       "change_percent": 2.0181395,
       "market_cap": 47416659968
@@ -229,7 +229,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.733334,
+      "per": 16.21993,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -317,7 +317,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.252218,
+      "per": 15.907426,
       "pbr": 3.1137455,
       "change_percent": 5.41923,
       "market_cap": 174737604608
@@ -343,7 +343,7 @@
     {
       "code": "AXON",
       "name": "Axon Enterprise",
-      "per": 141.73955,
+      "per": 133.17523,
       "pbr": 9.537006,
       "change_percent": 6.319195,
       "market_cap": 35896352768
@@ -375,7 +375,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.252218,
+      "per": 15.907426,
       "pbr": 3.1137455,
       "change_percent": 5.41923,
       "market_cap": 174737604608
@@ -383,7 +383,7 @@
     {
       "code": "PLTR",
       "name": "Palantir Technologies",
-      "per": 137.08725,
+      "per": 134.38158,
       "pbr": 43.823215,
       "change_percent": 4.8562583,
       "market_cap": 492163956736
@@ -399,7 +399,7 @@
     {
       "code": "TSLA",
       "name": "Tesla, Inc.",
-      "per": 414.03156,
+      "per": 437.03333,
       "pbr": 17.413229,
       "change_percent": 4.6006937,
       "market_cap": 1554738315264
@@ -439,7 +439,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.733334,
+      "per": 16.21993,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -495,20 +495,20 @@
       "market_cap": 94527791104
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 15.733334,
-      "pbr": 2.3273015,
-      "change_percent": 3.1919524,
-      "market_cap": 46873305088
-    },
-    {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.252218,
+      "per": 15.907426,
       "pbr": 3.1137455,
       "change_percent": 5.41923,
       "market_cap": 174737604608
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.21993,
+      "pbr": 2.3273015,
+      "change_percent": 3.1919524,
+      "market_cap": 46873305088
     }
   ],
   "per_pbr": [
@@ -537,20 +537,20 @@
       "market_cap": 45993549824
     },
     {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.907426,
+      "pbr": 3.1137455,
+      "change_percent": 5.41923,
+      "market_cap": 174737604608
+    },
+    {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.733334,
+      "per": 16.21993,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
-    },
-    {
-      "code": "GEHC",
-      "name": "GE HealthCare",
-      "per": 16.233332,
-      "pbr": 3.0334408,
-      "change_percent": 1.5508859,
-      "market_cap": 35230576640
     }
   ],
   "per_rise": [
@@ -571,12 +571,12 @@
       "market_cap": 72199061504
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 15.733334,
-      "pbr": 2.3273015,
-      "change_percent": 3.1919524,
-      "market_cap": 46873305088
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 15.907426,
+      "pbr": 3.1137455,
+      "change_percent": 5.41923,
+      "market_cap": 174737604608
     },
     {
       "code": "BKNG",
@@ -587,12 +587,12 @@
       "market_cap": 113949908992
     },
     {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.21993,
+      "pbr": 2.3273015,
+      "change_percent": 3.1919524,
+      "market_cap": 46873305088
     }
   ],
   "pbr_rise": [
@@ -607,7 +607,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 15.733334,
+      "per": 16.21993,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -623,11 +623,11 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.252218,
+      "per": 15.907426,
       "pbr": 3.1137455,
       "change_percent": 5.41923,
       "market_cap": 174737604608
     }
   ],
-  "generated_at": "2026-12-20T07:26:02+00:00"
+  "generated_at": "2026-12-20T13:58:34+00:00"
 }
