@@ -25,14 +25,6 @@
       "market_cap": 94527791104
     },
     {
-      "code": "ALNY",
-      "name": "Alnylam Pharmaceuticals",
-      "per": 8.64877,
-      "pbr": 6.4030457,
-      "change_percent": 0.67164693,
-      "market_cap": 23086819328
-    },
-    {
       "code": "PDD",
       "name": "PDD Holdings",
       "per": 9.511957,
@@ -105,20 +97,20 @@
       "market_cap": 3389279961088
     },
     {
+      "code": "INTU",
+      "name": "Intuit",
+      "per": 15.595734,
+      "pbr": 4.029712,
+      "change_percent": 1.3648715,
+      "market_cap": 73181249536
+    },
+    {
       "code": "BKR",
       "name": "Baker Hughes",
       "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
-    },
-    {
-      "code": "INTU",
-      "name": "Intuit",
-      "per": 15.808765,
-      "pbr": 4.029712,
-      "change_percent": 1.3648715,
-      "market_cap": 73181249536
     },
     {
       "code": "BKNG",
@@ -159,6 +151,14 @@
       "pbr": 8.527809,
       "change_percent": 2.1250047000000003,
       "market_cap": 189925228544
+    },
+    {
+      "code": "NFLX",
+      "name": "Netflix, Inc.",
+      "per": 17.480114,
+      "pbr": 8.627314,
+      "change_percent": 1.7361099000000002,
+      "market_cap": 252662235136
     }
   ],
   "pbr": [
@@ -177,6 +177,14 @@
       "pbr": 1.021058,
       "change_percent": 4.2286605,
       "market_cap": 94527791104
+    },
+    {
+      "code": "GM",
+      "name": "General Motors",
+      "per": 18.621443,
+      "pbr": 1.1503731,
+      "change_percent": 2.0750815,
+      "market_cap": 71786053632
     },
     {
       "code": "FANG",
@@ -313,14 +321,6 @@
       "pbr": 3.0842164,
       "change_percent": 0.603686,
       "market_cap": 106540949504
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
     }
   ],
   "rise": [
@@ -331,14 +331,6 @@
       "pbr": 49.388306,
       "change_percent": 9.249468,
       "market_cap": 162914369536
-    },
-    {
-      "code": "CRWV",
-      "name": "CoreWeave",
-      "per": null,
-      "pbr": 7.6407433,
-      "change_percent": 7.556671,
-      "market_cap": 31259107328
     },
     {
       "code": "AXON",
@@ -483,6 +475,14 @@
       "pbr": 1231.6719,
       "change_percent": 2.7381537000000002,
       "market_cap": 552854749184
+    },
+    {
+      "code": "NVDA",
+      "name": "Nvidia",
+      "per": 14.802936,
+      "pbr": 12.743188,
+      "change_percent": 2.504171,
+      "market_cap": 3389279961088
     }
   ],
   "triple": [
@@ -501,14 +501,6 @@
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
     }
   ],
   "per_pbr": [
@@ -571,6 +563,14 @@
       "market_cap": 72199061504
     },
     {
+      "code": "NVDA",
+      "name": "Nvidia",
+      "per": 14.802936,
+      "pbr": 12.743188,
+      "change_percent": 2.504171,
+      "market_cap": 3389279961088
+    },
+    {
       "code": "BKR",
       "name": "Baker Hughes",
       "per": 15.733334,
@@ -585,14 +585,6 @@
       "pbr": null,
       "change_percent": 3.3803346999999997,
       "market_cap": 113949908992
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
     }
   ],
   "pbr_rise": [
@@ -619,15 +611,7 @@
       "pbr": 2.5286398,
       "change_percent": 3.7424291999999997,
       "market_cap": 31097446400
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.252218,
-      "pbr": 3.1137455,
-      "change_percent": 5.41923,
-      "market_cap": 174737604608
     }
   ],
-  "generated_at": "2026-12-20T18:09:39+00:00"
+  "generated_at": "2026-12-20T23:00:04+00:00"
 }
