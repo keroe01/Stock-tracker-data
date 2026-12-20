@@ -89,20 +89,20 @@
       "market_cap": 15937740800
     },
     {
+      "code": "PSX",
+      "name": "PHILLIPS 66",
+      "per": 7.743324,
+      "pbr": 2.8004136,
+      "change_percent": 2.0833299,
+      "market_cap": 96141131776
+    },
+    {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
       "per": 7.755795,
       "pbr": 4.964385,
       "change_percent": -6.215326999999999,
       "market_cap": 911726346240
-    },
-    {
-      "code": "PSX",
-      "name": "PHILLIPS 66",
-      "per": 7.9047465,
-      "pbr": 2.8004136,
-      "change_percent": 2.0833299,
-      "market_cap": 96141131776
     },
     {
       "code": "UHS",
@@ -463,7 +463,7 @@
     {
       "code": "TSLA",
       "name": "TESLA INC",
-      "per": 437.03333,
+      "per": 414.03156,
       "pbr": 17.413229,
       "change_percent": 4.6006937,
       "market_cap": 1554738315264
@@ -522,5 +522,5 @@
   ],
   "per_rise": [],
   "pbr_rise": [],
-  "generated_at": "2026-12-19T18:01:00+00:00"
+  "generated_at": "2026-12-20T00:19:19+00:00"
 }

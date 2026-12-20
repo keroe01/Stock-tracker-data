@@ -105,20 +105,20 @@
       "market_cap": 3389279961088
     },
     {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 15.733334,
+      "pbr": 2.3273015,
+      "change_percent": 3.1919524,
+      "market_cap": 46873305088
+    },
+    {
       "code": "INTU",
       "name": "Intuit",
       "per": 15.808765,
       "pbr": 4.029712,
       "change_percent": 1.3648715,
       "market_cap": 73181249536
-    },
-    {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.054422,
-      "pbr": 2.3273015,
-      "change_percent": 3.1919524,
-      "market_cap": 46873305088
     },
     {
       "code": "BKNG",
@@ -229,7 +229,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -399,7 +399,7 @@
     {
       "code": "TSLA",
       "name": "Tesla, Inc.",
-      "per": 437.03333,
+      "per": 414.03156,
       "pbr": 17.413229,
       "change_percent": 4.6006937,
       "market_cap": 1554738315264
@@ -439,7 +439,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -497,7 +497,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -539,7 +539,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -573,7 +573,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -607,7 +607,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.054422,
+      "per": 15.733334,
       "pbr": 2.3273015,
       "change_percent": 3.1919524,
       "market_cap": 46873305088
@@ -629,5 +629,5 @@
       "market_cap": 174737604608
     }
   ],
-  "generated_at": "2026-12-19T18:01:00+00:00"
+  "generated_at": "2026-12-20T00:19:20+00:00"
 }
