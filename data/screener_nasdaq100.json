@@ -41,20 +41,20 @@
       "market_cap": 45993549824
     },
     {
+      "code": "HON",
+      "name": "Honeywell Technologies",
+      "per": 10.963856,
+      "pbr": 3.2207372,
+      "change_percent": 2.8899642,
+      "market_cap": 72199061504
+    },
+    {
       "code": "ADBE",
       "name": "Adobe Inc.",
       "per": 11.079956,
       "pbr": 6.5265403,
       "change_percent": 1.3040254,
       "market_cap": 79821029376
-    },
-    {
-      "code": "HON",
-      "name": "Honeywell Technologies",
-      "per": 11.279127,
-      "pbr": 3.2207372,
-      "change_percent": 2.8899642,
-      "market_cap": 72199061504
     },
     {
       "code": "QCOM",
@@ -75,7 +75,7 @@
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 14.548824,
+      "per": 14.376161,
       "pbr": 5.1934905,
       "change_percent": 1.2059924,
       "market_cap": 3425231175680
@@ -83,7 +83,7 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.(Class A)",
-      "per": 14.751436,
+      "per": 14.614071,
       "pbr": 5.2658167,
       "change_percent": 0.9181111000000001,
       "market_cap": 3472931946496
@@ -455,7 +455,7 @@
     {
       "code": "HON",
       "name": "Honeywell Technologies",
-      "per": 11.279127,
+      "per": 10.963856,
       "pbr": 3.2207372,
       "change_percent": 2.8899642,
       "market_cap": 72199061504
@@ -557,7 +557,7 @@
     {
       "code": "HON",
       "name": "Honeywell Technologies",
-      "per": 11.279127,
+      "per": 10.963856,
       "pbr": 3.2207372,
       "change_percent": 2.8899642,
       "market_cap": 72199061504
@@ -613,5 +613,5 @@
       "market_cap": 31097446400
     }
   ],
-  "generated_at": "2026-12-20T23:00:04+00:00"
+  "generated_at": "2026-12-21T03:19:56+00:00"
 }

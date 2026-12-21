@@ -245,7 +245,7 @@
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.7641325,
+      "per": 10.548233,
       "pbr": 0.9552807,
       "change_percent": 2.0042501,
       "market_cap": 182800793600
@@ -277,7 +277,7 @@
     {
       "code": "AIG",
       "name": "AMERICAN INTERNATIONAL GROUP",
-      "per": 12.150082,
+      "per": 12.0323105,
       "pbr": 0.9935966,
       "change_percent": 0.9761400499999999,
       "market_cap": 38613327872
@@ -351,8 +351,8 @@
     {
       "code": "CCL",
       "name": "CARNIVAL CORP LTD",
-      "per": 13.76652,
-      "pbr": 2.977892,
+      "per": 12.913222,
+      "pbr": 3.040475,
       "change_percent": 6.50988,
       "market_cap": 41718751232
     },
@@ -522,5 +522,5 @@
   ],
   "per_rise": [],
   "pbr_rise": [],
-  "generated_at": "2026-12-20T23:00:03+00:00"
+  "generated_at": "2026-12-21T03:19:55+00:00"
 }
