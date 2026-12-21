@@ -163,22 +163,6 @@
   ],
   "pbr": [
     {
-      "code": "ARE",
-      "name": "ALEXANDRIA REAL ESTATE EQUIT",
-      "per": null,
-      "pbr": 0.44329575,
-      "change_percent": -0.181875,
-      "market_cap": 6691251712
-    },
-    {
-      "code": "MOS",
-      "name": "MOSAIC CO/THE",
-      "per": null,
-      "pbr": 0.60240287,
-      "change_percent": 3.83123,
-      "market_cap": 6806317056
-    },
-    {
       "code": "LEN",
       "name": "LENNAR CORP A",
       "per": 12.217557,
@@ -321,6 +305,22 @@
       "pbr": 1.026152,
       "change_percent": -0.955962,
       "market_cap": 16722147328
+    },
+    {
+      "code": "MTB",
+      "name": "M + T BANK CORP",
+      "per": 9.820073,
+      "pbr": 1.0793632,
+      "change_percent": 0.468179,
+      "market_cap": 27086157824
+    },
+    {
+      "code": "SW",
+      "name": "SMURFIT WESTROCK PLC",
+      "per": 44.360466,
+      "pbr": 1.110626,
+      "change_percent": 1.5167599999999999,
+      "market_cap": 20010704896
     }
   ],
   "rise": [
@@ -522,5 +522,5 @@
   ],
   "per_rise": [],
   "pbr_rise": [],
-  "generated_at": "2026-12-21T03:19:55+00:00"
+  "generated_at": "2026-12-21T11:25:18+00:00"
 }
