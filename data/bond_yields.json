@@ -34494,5 +34494,33 @@
     "date": "2026-12-22",
     "yield": 5.41,
     "collected_at": "2026-12-23T00:04:57+00:00"
+  },
+  {
+    "country": "JP",
+    "maturity": "10Y",
+    "date": "2026-12-22",
+    "yield": 2.754,
+    "collected_at": "2026-12-23T08:05:14+00:00"
+  },
+  {
+    "country": "JP",
+    "maturity": "30Y",
+    "date": "2026-12-22",
+    "yield": 3.998,
+    "collected_at": "2026-12-23T08:05:14+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "10Y",
+    "date": "2026-12-23",
+    "yield": 3.66,
+    "collected_at": "2026-12-23T08:05:18+00:00"
+  },
+  {
+    "country": "KR",
+    "maturity": "30Y",
+    "date": "2026-12-23",
+    "yield": 3.862,
+    "collected_at": "2026-12-23T08:05:18+00:00"
   }
 ]
