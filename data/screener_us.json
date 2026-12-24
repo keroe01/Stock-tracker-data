@@ -35,7 +35,7 @@
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 5.943052,
+      "per": 5.951186,
       "pbr": 2.1433208,
       "change_percent": 0.5666270400000001,
       "market_cap": 64559575040
@@ -65,17 +65,9 @@
       "market_cap": 24764905472
     },
     {
-      "code": "MPC",
-      "name": "MARATHON PETROLEUM CORP",
-      "per": 7.1333857,
-      "pbr": 4.32165,
-      "change_percent": -0.6834709999999999,
-      "market_cap": 99309518848
-    },
-    {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "per": 7.189091,
+      "per": 6.9549885,
       "pbr": 4.7509985,
       "change_percent": -0.37277299999999997,
       "market_cap": 871769047040
@@ -89,20 +81,20 @@
       "market_cap": 19677564928
     },
     {
+      "code": "MPC",
+      "name": "MARATHON PETROLEUM CORP",
+      "per": 7.2266693,
+      "pbr": 4.32165,
+      "change_percent": -0.6834709999999999,
+      "market_cap": 99309518848
+    },
+    {
       "code": "CF",
       "name": "CF INDUSTRIES HOLDINGS INC",
       "per": 7.7284904,
       "pbr": 2.8433177,
       "change_percent": -0.616668,
       "market_cap": 16031363072
-    },
-    {
-      "code": "PSX",
-      "name": "PHILLIPS 66",
-      "per": 7.9873095,
-      "pbr": 2.860519,
-      "change_percent": 0.17906099,
-      "market_cap": 98204614656
     },
     {
       "code": "UHS",
@@ -113,20 +105,12 @@
       "market_cap": 11269835776
     },
     {
-      "code": "ACGL",
-      "name": "ARCH CAPITAL GROUP LTD",
-      "per": 8.268982,
-      "pbr": 1.5011805,
-      "change_percent": 0.362748,
-      "market_cap": 33324029952
-    },
-    {
-      "code": "LULU",
-      "name": "LULULEMON ATHLETICA INC",
-      "per": 8.280139,
-      "pbr": 2.209391,
-      "change_percent": 4.099880000000001,
-      "market_cap": 10302891008
+      "code": "PSX",
+      "name": "PHILLIPS 66",
+      "per": 8.089973,
+      "pbr": 2.860519,
+      "change_percent": 0.17906099,
+      "market_cap": 98204614656
     },
     {
       "code": "EG",
@@ -145,12 +129,20 @@
       "market_cap": 102431457280
     },
     {
-      "code": "CMCSA",
-      "name": "COMCAST CORP CLASS A",
-      "per": 8.364198,
-      "pbr": 1.0394692,
-      "change_percent": 0.631267,
-      "market_cap": 96232267776
+      "code": "ACGL",
+      "name": "ARCH CAPITAL GROUP LTD",
+      "per": 8.370401,
+      "pbr": 1.5011805,
+      "change_percent": 0.362748,
+      "market_cap": 33324029952
+    },
+    {
+      "code": "LULU",
+      "name": "LULULEMON ATHLETICA INC",
+      "per": 8.441202,
+      "pbr": 2.209391,
+      "change_percent": 4.099880000000001,
+      "market_cap": 10302891008
     },
     {
       "code": "HIG",
@@ -159,6 +151,14 @@
       "pbr": 1.8492626,
       "change_percent": -0.13288399,
       "market_cap": 34164736000
+    },
+    {
+      "code": "CMCSA",
+      "name": "COMCAST CORP CLASS A",
+      "per": 8.57595,
+      "pbr": 1.0394692,
+      "change_percent": 0.631267,
+      "market_cap": 96232267776
     }
   ],
   "pbr": [
@@ -229,7 +229,7 @@
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.647565,
+      "per": 10.88672,
       "pbr": 0.9642765,
       "change_percent": 0.9508310000000001,
       "market_cap": 184522194944
@@ -261,7 +261,7 @@
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 11.1737385,
+      "per": 11.219068,
       "pbr": 1.0150673,
       "change_percent": 1.02283005,
       "market_cap": 23185678336
@@ -293,7 +293,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.364198,
+      "per": 8.57595,
       "pbr": 1.0394692,
       "change_percent": 0.631267,
       "market_cap": 96232267776
@@ -309,7 +309,7 @@
     {
       "code": "MTB",
       "name": "M + T BANK CORP",
-      "per": 9.892523,
+      "per": 9.954546,
       "pbr": 1.0890229,
       "change_percent": 0.7029610000000001,
       "market_cap": 27328561152
@@ -335,7 +335,7 @@
     {
       "code": "COHR",
       "name": "COHERENT CORP",
-      "per": 62.02133,
+      "per": 54.188408,
       "pbr": 4.5492153,
       "change_percent": 5.26888,
       "market_cap": 51549995008
@@ -351,7 +351,7 @@
     {
       "code": "NVDA",
       "name": "NVIDIA CORP",
-      "per": 15.856981,
+      "per": 15.124597,
       "pbr": 12.70619,
       "change_percent": 4.357819999999999,
       "market_cap": 3379439861760
@@ -359,7 +359,7 @@
     {
       "code": "LULU",
       "name": "LULULEMON ATHLETICA INC",
-      "per": 8.280139,
+      "per": 8.441202,
       "pbr": 2.209391,
       "change_percent": 4.099880000000001,
       "market_cap": 10302891008
@@ -367,7 +367,7 @@
     {
       "code": "SN",
       "name": "SHARKNINJA INC",
-      "per": 44.082882,
+      "per": 41.050335,
       "pbr": 10.902367,
       "change_percent": 3.77503,
       "market_cap": 34475409408
@@ -391,7 +391,7 @@
     {
       "code": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "per": 13.297396,
+      "per": 12.754836,
       "pbr": 14.507701,
       "change_percent": 3.16358,
       "market_cap": 135737098240
@@ -514,7 +514,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.364198,
+      "per": 8.57595,
       "pbr": 1.0394692,
       "change_percent": 0.631267,
       "market_cap": 96232267776
@@ -540,12 +540,12 @@
     {
       "code": "LULU",
       "name": "LULULEMON ATHLETICA INC",
-      "per": 8.280139,
+      "per": 8.441202,
       "pbr": 2.209391,
       "change_percent": 4.099880000000001,
       "market_cap": 10302891008
     }
   ],
   "pbr_rise": [],
-  "generated_at": "2026-12-24T04:18:37+00:00"
+  "generated_at": "2026-12-24T13:00:47+00:00"
 }
