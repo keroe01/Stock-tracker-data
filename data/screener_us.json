@@ -13,40 +13,32 @@
       "name": "ECHOSTAR CORP A",
       "per": 3.7364032,
       "pbr": 1.7687343,
-      "change_percent": 2.5577224999999997,
+      "change_percent": 2.5577199,
       "market_cap": 29985298432
+    },
+    {
+      "code": "SMCI",
+      "name": "SUPER MICRO COMPUTER INC",
+      "per": 5.780591,
+      "pbr": 1.5251878,
+      "change_percent": 5.4657403,
+      "market_cap": 18062829568
     },
     {
       "code": "SNDK",
       "name": "SANDISK CORP",
-      "per": 5.5828004,
+      "per": 5.8404684,
       "pbr": 5.5469794,
-      "change_percent": 1.1292635,
+      "change_percent": 1.1292599,
       "market_cap": 99391963136
     },
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 5.9174414,
+      "per": 5.943052,
       "pbr": 2.1433208,
       "change_percent": 0.5666270400000001,
       "market_cap": 64559575040
-    },
-    {
-      "code": "SMCI",
-      "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.9694986,
-      "pbr": 1.5251878,
-      "change_percent": 5.4657437,
-      "market_cap": 18062829568
-    },
-    {
-      "code": "APA",
-      "name": "APA CORP",
-      "per": 6.5671406,
-      "pbr": 1.9679037,
-      "change_percent": 0.5077347,
-      "market_cap": 13957377024
     },
     {
       "code": "SYF",
@@ -57,9 +49,17 @@
       "market_cap": 19771095040
     },
     {
+      "code": "APA",
+      "name": "APA CORP",
+      "per": 6.7593493,
+      "pbr": 1.9679037,
+      "change_percent": 0.5077349999999999,
+      "market_cap": 13957377024
+    },
+    {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "per": 6.8395324,
+      "per": 6.8540998,
       "pbr": 1.3908157,
       "change_percent": 0.46831598,
       "market_cap": 24764905472
@@ -77,13 +77,13 @@
       "name": "MICRON TECHNOLOGY INC",
       "per": 7.189091,
       "pbr": 4.7509985,
-      "change_percent": -0.37277334,
+      "change_percent": -0.37277299999999997,
       "market_cap": 871769047040
     },
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.3511643,
+      "per": 7.2020288,
       "pbr": 1.0090482,
       "change_percent": -0.8033560000000001,
       "market_cap": 19677564928
@@ -91,7 +91,7 @@
     {
       "code": "CF",
       "name": "CF INDUSTRIES HOLDINGS INC",
-      "per": 7.77234,
+      "per": 7.7284904,
       "pbr": 2.8433177,
       "change_percent": -0.616668,
       "market_cap": 16031363072
@@ -105,11 +105,19 @@
       "market_cap": 98204614656
     },
     {
+      "code": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES B",
+      "per": 8.067685,
+      "pbr": 1.4834827,
+      "change_percent": 1.39004,
+      "market_cap": 11269835776
+    },
+    {
       "code": "ACGL",
       "name": "ARCH CAPITAL GROUP LTD",
       "per": 8.268982,
       "pbr": 1.5011805,
-      "change_percent": 0.3627478,
+      "change_percent": 0.362748,
       "market_cap": 33324029952
     },
     {
@@ -117,8 +125,16 @@
       "name": "LULULEMON ATHLETICA INC",
       "per": 8.280139,
       "pbr": 2.209391,
-      "change_percent": 4.0998828000000005,
+      "change_percent": 4.099880000000001,
       "market_cap": 10302891008
+    },
+    {
+      "code": "EG",
+      "name": "EVEREST GROUP LTD",
+      "per": 8.29489,
+      "pbr": 1.0437452,
+      "change_percent": 0.874986,
+      "market_cap": 14733480960
     },
     {
       "code": "VLO",
@@ -133,29 +149,13 @@
       "name": "COMCAST CORP CLASS A",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
-    },
-    {
-      "code": "EG",
-      "name": "EVEREST GROUP LTD",
-      "per": 8.39291,
-      "pbr": 1.0437452,
-      "change_percent": 0.874986,
-      "market_cap": 14733480960
-    },
-    {
-      "code": "UHS",
-      "name": "UNIVERSAL HEALTH SERVICES B",
-      "per": 8.440414,
-      "pbr": 1.4834827,
-      "change_percent": 1.39004,
-      "market_cap": 11269835776
     },
     {
       "code": "HIG",
       "name": "HARTFORD INSURANCE GROUP INC",
-      "per": 8.551539,
+      "per": 8.528706,
       "pbr": 1.8492626,
       "change_percent": -0.13288399,
       "market_cap": 34164736000
@@ -165,8 +165,8 @@
     {
       "code": "LEN",
       "name": "LENNAR CORP A",
-      "per": 18.406977,
-      "pbr": 0.6955643,
+      "per": 12.08397,
+      "pbr": 0.69872653,
       "change_percent": 0.8922899999999999,
       "market_cap": 15063842816
     },
@@ -205,7 +205,7 @@
     {
       "code": "VICI",
       "name": "VICI PROPERTIES INC",
-      "per": 11.004629,
+      "per": 11.107476,
       "pbr": 0.9021558,
       "change_percent": 0.0842125,
       "market_cap": 26172805120
@@ -213,7 +213,7 @@
     {
       "code": "TFC",
       "name": "TRUIST FINANCIAL CORP",
-      "per": 10.8820505,
+      "per": 10.938144,
       "pbr": 0.90730286,
       "change_percent": 0.592557,
       "market_cap": 50863849472
@@ -221,15 +221,15 @@
     {
       "code": "HBAN",
       "name": "HUNTINGTON BANCSHARES INC",
-      "per": 11.066115,
+      "per": 10.9754095,
       "pbr": 0.92109793,
-      "change_percent": 0.8283178,
+      "change_percent": 0.8283179999999999,
       "market_cap": 26986035200
     },
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.865498,
+      "per": 10.647565,
       "pbr": 0.9642765,
       "change_percent": 0.9508310000000001,
       "market_cap": 184522194944
@@ -237,7 +237,7 @@
     {
       "code": "COF",
       "name": "CAPITAL ONE FINANCIAL CORP",
-      "per": 10.467525,
+      "per": 10.499693,
       "pbr": 0.9764616,
       "change_percent": 0.55921604,
       "market_cap": 102759915520
@@ -253,7 +253,7 @@
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.3511643,
+      "per": 7.2020288,
       "pbr": 1.0090482,
       "change_percent": -0.8033560000000001,
       "market_cap": 19677564928
@@ -261,7 +261,7 @@
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 11.128774,
+      "per": 11.1737385,
       "pbr": 1.0150673,
       "change_percent": 1.02283005,
       "market_cap": 23185678336
@@ -269,7 +269,7 @@
     {
       "code": "AIG",
       "name": "AMERICAN INTERNATIONAL GROUP",
-      "per": 12.3554125,
+      "per": 12.375405,
       "pbr": 1.0202775,
       "change_percent": 0.804008,
       "market_cap": 39650205696
@@ -285,7 +285,7 @@
     {
       "code": "BG",
       "name": "BUNGE GLOBAL SA",
-      "per": 15.201739,
+      "per": 15.018901,
       "pbr": 1.0306325,
       "change_percent": -0.51217503,
       "market_cap": 16795162624
@@ -295,13 +295,13 @@
       "name": "COMCAST CORP CLASS A",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
     },
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.39291,
+      "per": 8.29489,
       "pbr": 1.0437452,
       "change_percent": 0.874986,
       "market_cap": 14733480960
@@ -327,9 +327,9 @@
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.9694986,
+      "per": 5.780591,
       "pbr": 1.5251878,
-      "change_percent": 5.4657437,
+      "change_percent": 5.4657403,
       "market_cap": 18062829568
     },
     {
@@ -353,7 +353,7 @@
       "name": "NVIDIA CORP",
       "per": 15.856981,
       "pbr": 12.70619,
-      "change_percent": 4.3578193,
+      "change_percent": 4.357819999999999,
       "market_cap": 3379439861760
     },
     {
@@ -361,7 +361,7 @@
       "name": "LULULEMON ATHLETICA INC",
       "per": 8.280139,
       "pbr": 2.209391,
-      "change_percent": 4.0998828000000005,
+      "change_percent": 4.099880000000001,
       "market_cap": 10302891008
     },
     {
@@ -375,7 +375,7 @@
     {
       "code": "LUV",
       "name": "SOUTHWEST AIRLINES CO",
-      "per": 22.284973,
+      "per": 20.980488,
       "pbr": 2.8732712,
       "change_percent": 3.7635601999999997,
       "market_cap": 21057796096
@@ -383,7 +383,7 @@
     {
       "code": "DELL",
       "name": "DELL TECHNOLOGIES  C",
-      "per": 15.510318,
+      "per": 15.019567,
       "pbr": null,
       "change_percent": 3.4554902,
       "market_cap": 224951697408
@@ -393,7 +393,7 @@
       "name": "WESTERN DIGITAL CORP",
       "per": 13.297396,
       "pbr": 14.507701,
-      "change_percent": 3.1635832,
+      "change_percent": 3.16358,
       "market_cap": 135737098240
     },
     {
@@ -409,7 +409,7 @@
       "name": "CASEY S GENERAL STORES INC",
       "per": 37.411236,
       "pbr": 6.8760033,
-      "change_percent": 3.0845918,
+      "change_percent": 3.08459,
       "market_cap": 29229774848
     },
     {
@@ -417,13 +417,13 @@
       "name": "SEAGATE TECHNOLOGY HOLDINGS",
       "per": 31.78343,
       "pbr": 40.321316,
-      "change_percent": 3.0466316,
+      "change_percent": 3.0466300000000004,
       "market_cap": 139139284992
     },
     {
       "code": "FIX",
       "name": "COMFORT SYSTEMS USA INC",
-      "per": 26.105036,
+      "per": 26.088121,
       "pbr": 12.652329,
       "change_percent": 2.9639201,
       "market_cap": 42258771968
@@ -439,7 +439,7 @@
     {
       "code": "VRT",
       "name": "VERTIV HOLDINGS CO A",
-      "per": 37.544178,
+      "per": 34.947666,
       "pbr": 13.083975,
       "change_percent": 2.89472,
       "market_cap": 71994744832
@@ -457,13 +457,13 @@
       "name": "BROADCOM INC",
       "per": 42.926956,
       "pbr": 16.99698,
-      "change_percent": 2.7536359,
+      "change_percent": 2.75364,
       "market_cap": 1911916199936
     },
     {
       "code": "MLM",
       "name": "MARTIN MARIETTA MATERIALS",
-      "per": 42.386463,
+      "per": 42.07015,
       "pbr": 2.270353,
       "change_percent": 2.6045201000000002,
       "market_cap": 40092336128
@@ -473,7 +473,7 @@
       "name": "ECHOSTAR CORP A",
       "per": 3.7364032,
       "pbr": 1.7687343,
-      "change_percent": 2.5577224999999997,
+      "change_percent": 2.5577199,
       "market_cap": 29985298432
     },
     {
@@ -481,7 +481,7 @@
       "name": "ADVANCED MICRO DEVICES",
       "per": 104.192314,
       "pbr": 11.693245,
-      "change_percent": 2.5187075,
+      "change_percent": 2.51871,
       "market_cap": 807043072000
     }
   ],
@@ -498,26 +498,26 @@
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.3511643,
+      "per": 7.2020288,
       "pbr": 1.0090482,
       "change_percent": -0.8033560000000001,
       "market_cap": 19677564928
+    },
+    {
+      "code": "EG",
+      "name": "EVEREST GROUP LTD",
+      "per": 8.29489,
+      "pbr": 1.0437452,
+      "change_percent": 0.874986,
+      "market_cap": 14733480960
     },
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
-    },
-    {
-      "code": "EG",
-      "name": "EVEREST GROUP LTD",
-      "per": 8.39291,
-      "pbr": 1.0437452,
-      "change_percent": 0.874986,
-      "market_cap": 14733480960
     }
   ],
   "per_rise": [
@@ -526,15 +526,15 @@
       "name": "ECHOSTAR CORP A",
       "per": 3.7364032,
       "pbr": 1.7687343,
-      "change_percent": 2.5577224999999997,
+      "change_percent": 2.5577199,
       "market_cap": 29985298432
     },
     {
       "code": "SMCI",
       "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.9694986,
+      "per": 5.780591,
       "pbr": 1.5251878,
-      "change_percent": 5.4657437,
+      "change_percent": 5.4657403,
       "market_cap": 18062829568
     },
     {
@@ -542,10 +542,10 @@
       "name": "LULULEMON ATHLETICA INC",
       "per": 8.280139,
       "pbr": 2.209391,
-      "change_percent": 4.0998828000000005,
+      "change_percent": 4.099880000000001,
       "market_cap": 10302891008
     }
   ],
   "pbr_rise": [],
-  "generated_at": "2026-12-23T22:27:55+00:00"
+  "generated_at": "2026-12-24T04:18:37+00:00"
 }

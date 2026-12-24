@@ -3,9 +3,9 @@
     {
       "code": "SNDK",
       "name": "Sandisk",
-      "per": 5.5828004,
+      "per": 5.8404684,
       "pbr": 5.5469794,
-      "change_percent": 1.1292635,
+      "change_percent": 1.1292599,
       "market_cap": 99391963136
     },
     {
@@ -13,7 +13,7 @@
       "name": "Micron Technology",
       "per": 7.189091,
       "pbr": 4.7509985,
-      "change_percent": -0.37277334,
+      "change_percent": -0.37277299999999997,
       "market_cap": 871769047040
     },
     {
@@ -21,7 +21,7 @@
       "name": "Comcast",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
     },
     {
@@ -29,7 +29,7 @@
       "name": "PDD Holdings",
       "per": 9.737812,
       "pbr": 1.7764411,
-      "change_percent": 0.6156894399999999,
+      "change_percent": 0.61568897,
       "market_cap": 127934873600
     },
     {
@@ -37,7 +37,7 @@
       "name": "PayPal",
       "per": 10.767176,
       "pbr": 2.4238517,
-      "change_percent": 1.4474449,
+      "change_percent": 1.44744,
       "market_cap": 46865739776
     },
     {
@@ -45,7 +45,7 @@
       "name": "Adobe Inc.",
       "per": 11.0425415,
       "pbr": 6.5255857,
-      "change_percent": -0.4031288,
+      "change_percent": -0.40312903000000005,
       "market_cap": 79809347584
     },
     {
@@ -53,7 +53,7 @@
       "name": "Honeywell Technologies",
       "per": 11.172049,
       "pbr": 3.2818959,
-      "change_percent": 1.1828409,
+      "change_percent": 1.18284,
       "market_cap": 73570058240
     },
     {
@@ -61,7 +61,7 @@
       "name": "Qualcomm",
       "per": 12.928347,
       "pbr": 5.7896967,
-      "change_percent": 1.4834101,
+      "change_percent": 1.48341,
       "market_cap": 175683305472
     },
     {
@@ -69,23 +69,23 @@
       "name": "Western Digital",
       "per": 13.297396,
       "pbr": 14.507701,
-      "change_percent": 3.1635832,
+      "change_percent": 3.16358,
       "market_cap": 135737098240
     },
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 14.900835,
+      "per": 14.731683,
       "pbr": 5.321925,
-      "change_percent": -0.18180163000000002,
+      "change_percent": -0.18180200000000002,
       "market_cap": 3509936979968
     },
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.(Class A)",
-      "per": 15.129118,
+      "per": 14.972582,
       "pbr": 5.394997,
-      "change_percent": -0.17246136,
+      "change_percent": -0.172461,
       "market_cap": 3558129532928
     },
     {
@@ -93,7 +93,7 @@
       "name": "Nvidia",
       "per": 15.856981,
       "pbr": 12.70619,
-      "change_percent": 4.3578193,
+      "change_percent": 4.357819999999999,
       "market_cap": 3379439861760
     },
     {
@@ -101,47 +101,47 @@
       "name": "Intuit",
       "per": 15.87934,
       "pbr": 4.047702,
-      "change_percent": 0.35249658,
+      "change_percent": 0.352497,
       "market_cap": 73507954688
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.093332,
+      "pbr": 2.3805532,
+      "change_percent": 1.10995,
+      "market_cap": 47945826304
     },
     {
       "code": "BKNG",
       "name": "Booking Holdings",
       "per": 16.242748,
       "pbr": null,
-      "change_percent": -1.05345845,
+      "change_percent": -1.05346,
       "market_cap": 112462503936
-    },
-    {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.343298,
-      "pbr": 3.1990635,
-      "change_percent": 0.25732652,
-      "market_cap": 179525517312
     },
     {
       "code": "GEHC",
       "name": "GE HealthCare",
       "per": 16.574423,
       "pbr": 3.0778213,
-      "change_percent": 0.66207875,
+      "change_percent": 0.662079,
       "market_cap": 35746017280
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.591064,
-      "pbr": 2.3805532,
-      "change_percent": 1.1099451999999999,
-      "market_cap": 47945826304
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 16.697536,
+      "pbr": 3.1990635,
+      "change_percent": 0.257327,
+      "market_cap": 179525517312
     },
     {
       "code": "EXC",
       "name": "Exelon",
       "per": 17.0,
       "pbr": 1.5005496,
-      "change_percent": 0.16047615,
+      "change_percent": 0.160476,
       "market_cap": 45214633984
     },
     {
@@ -149,7 +149,7 @@
       "name": "PepsiCo",
       "per": 17.268232,
       "pbr": 8.548002,
-      "change_percent": 0.35197916,
+      "change_percent": 0.35197898,
       "market_cap": 190374936576
     },
     {
@@ -157,7 +157,7 @@
       "name": "Roper Technologies",
       "per": 17.591179,
       "pbr": 2.3062744,
-      "change_percent": -1.3647791,
+      "change_percent": -1.3647799,
       "market_cap": 44233633792
     }
   ],
@@ -167,7 +167,7 @@
       "name": "MicroStrategy",
       "per": null,
       "pbr": 0.4674085,
-      "change_percent": -0.16257272,
+      "change_percent": -0.162573,
       "market_cap": 26752206848
     },
     {
@@ -175,23 +175,23 @@
       "name": "Comcast",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
     },
     {
       "code": "GM",
       "name": "General Motors",
-      "per": 19.444206,
+      "per": 19.827133,
       "pbr": 1.2248567,
-      "change_percent": 1.4669623999999999,
+      "change_percent": 1.46696,
       "market_cap": 76434014208
     },
     {
       "code": "FANG",
       "name": "Diamondback Energy",
-      "per": 22.715038,
+      "per": 23.17362,
       "pbr": 1.2338936,
-      "change_percent": -0.50275084,
+      "change_percent": -0.50275098,
       "market_cap": 50746236928
     },
     {
@@ -199,7 +199,7 @@
       "name": "Exelon",
       "per": 17.0,
       "pbr": 1.5005496,
-      "change_percent": 0.16047615,
+      "change_percent": 0.160476,
       "market_cap": 45214633984
     },
     {
@@ -207,7 +207,7 @@
       "name": "Keurig Dr Pepper",
       "per": 29.607143,
       "pbr": 1.7748755,
-      "change_percent": 1.0667432,
+      "change_percent": 1.06674,
       "market_cap": 47339712512
     },
     {
@@ -215,7 +215,7 @@
       "name": "PDD Holdings",
       "per": 9.737812,
       "pbr": 1.7764411,
-      "change_percent": 0.6156894399999999,
+      "change_percent": 0.61568897,
       "market_cap": 127934873600
     },
     {
@@ -223,7 +223,7 @@
       "name": "Xcel Energy",
       "per": 18.50816,
       "pbr": 1.9774855,
-      "change_percent": 0.59546586,
+      "change_percent": 0.5954659999999999,
       "market_cap": 50964832256
     },
     {
@@ -231,7 +231,7 @@
       "name": "American Electric Power",
       "per": 20.5,
       "pbr": 2.08433,
-      "change_percent": 0.52079284,
+      "change_percent": 0.5207930000000001,
       "market_cap": 68316274688
     },
     {
@@ -239,7 +239,7 @@
       "name": "Nebius Group",
       "per": null,
       "pbr": 2.2699883,
-      "change_percent": 2.450821,
+      "change_percent": 2.45082,
       "market_cap": 27916527616
     },
     {
@@ -247,15 +247,15 @@
       "name": "Roper Technologies",
       "per": 17.591179,
       "pbr": 2.3062744,
-      "change_percent": -1.3647791,
+      "change_percent": -1.3647799,
       "market_cap": 44233633792
     },
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.591064,
+      "per": 16.093332,
       "pbr": 2.3805532,
-      "change_percent": 1.1099451999999999,
+      "change_percent": 1.10995,
       "market_cap": 47945826304
     },
     {
@@ -263,7 +263,7 @@
       "name": "PayPal",
       "per": 10.767176,
       "pbr": 2.4238517,
-      "change_percent": 1.4474449,
+      "change_percent": 1.44744,
       "market_cap": 46865739776
     },
     {
@@ -271,7 +271,7 @@
       "name": "Synopsys",
       "per": 115.09809,
       "pbr": 2.6291516,
-      "change_percent": 0.07344173500000001,
+      "change_percent": 0.0734417,
       "market_cap": 80379879424
     },
     {
@@ -279,7 +279,7 @@
       "name": "Paccar",
       "per": 19.977442,
       "pbr": 2.6733072,
-      "change_percent": 1.0938852000000001,
+      "change_percent": 1.09389,
       "market_cap": 55956987904
     },
     {
@@ -287,7 +287,7 @@
       "name": "Intel",
       "per": null,
       "pbr": 2.6800978,
-      "change_percent": 1.9869898000000001,
+      "change_percent": 1.98699,
       "market_cap": 308269973504
     },
     {
@@ -295,7 +295,7 @@
       "name": "Mondelez International",
       "per": 19.833855,
       "pbr": 3.0203362,
-      "change_percent": 0.9735088,
+      "change_percent": 0.973509,
       "market_cap": 80089595904
     },
     {
@@ -303,7 +303,7 @@
       "name": "Constellation Energy",
       "per": 22.64148,
       "pbr": 3.0274303,
-      "change_percent": 0.66116513,
+      "change_percent": 0.661165,
       "market_cap": 99034054656
     },
     {
@@ -311,15 +311,15 @@
       "name": "GE HealthCare",
       "per": 16.574423,
       "pbr": 3.0778213,
-      "change_percent": 0.66207875,
+      "change_percent": 0.662079,
       "market_cap": 35746017280
     },
     {
       "code": "MDLN",
       "name": "Medline Inc.",
-      "per": 94.704544,
+      "per": 99.21429,
       "pbr": 3.1039104,
-      "change_percent": 0.7982535000000001,
+      "change_percent": 0.798254,
       "market_cap": 54571712512
     }
   ],
@@ -329,7 +329,7 @@
       "name": "Nvidia",
       "per": 15.856981,
       "pbr": 12.70619,
-      "change_percent": 4.3578193,
+      "change_percent": 4.357819999999999,
       "market_cap": 3379439861760
     },
     {
@@ -337,7 +337,7 @@
       "name": "Western Digital",
       "per": 13.297396,
       "pbr": 14.507701,
-      "change_percent": 3.1635832,
+      "change_percent": 3.16358,
       "market_cap": 135737098240
     },
     {
@@ -345,15 +345,15 @@
       "name": "Seagate Technology",
       "per": 31.78343,
       "pbr": 40.321316,
-      "change_percent": 3.0466316,
+      "change_percent": 3.0466300000000004,
       "market_cap": 139139284992
     },
     {
       "code": "SPCX",
       "name": "SpaceX",
-      "per": 645.4584,
+      "per": 673.5217,
       "pbr": 11.899678,
-      "change_percent": 3.0329216,
+      "change_percent": 3.03292,
       "market_cap": 2103842701312
     },
     {
@@ -361,7 +361,7 @@
       "name": "Broadcom",
       "per": 42.926956,
       "pbr": 16.99698,
-      "change_percent": 2.7536359,
+      "change_percent": 2.75364,
       "market_cap": 1911916199936
     },
     {
@@ -369,7 +369,7 @@
       "name": "Advanced Micro Devices",
       "per": 104.192314,
       "pbr": 11.693245,
-      "change_percent": 2.5187075,
+      "change_percent": 2.51871,
       "market_cap": 807043072000
     },
     {
@@ -377,7 +377,7 @@
       "name": "Netflix, Inc.",
       "per": 18.659943,
       "pbr": 9.0788,
-      "change_percent": 2.4525303,
+      "change_percent": 2.45253,
       "market_cap": 265884614656
     },
     {
@@ -385,15 +385,15 @@
       "name": "Nebius Group",
       "per": null,
       "pbr": 2.2699883,
-      "change_percent": 2.450821,
+      "change_percent": 2.45082,
       "market_cap": 27916527616
     },
     {
       "code": "MPWR",
       "name": "Monolithic Power Systems",
-      "per": 79.474785,
+      "per": 79.95698,
       "pbr": 18.943338,
-      "change_percent": 2.211159,
+      "change_percent": 2.21116,
       "market_cap": 70695067648
     },
     {
@@ -401,7 +401,7 @@
       "name": "Honeywell Aerospace",
       "per": 49.653294,
       "pbr": null,
-      "change_percent": 2.1094728,
+      "change_percent": 2.1094698,
       "market_cap": 54938443776
     },
     {
@@ -409,7 +409,7 @@
       "name": "Rocket Lab",
       "per": null,
       "pbr": 6.3224277,
-      "change_percent": 2.0536965,
+      "change_percent": 2.0537,
       "market_cap": 38625239040
     },
     {
@@ -417,23 +417,23 @@
       "name": "Intel",
       "per": null,
       "pbr": 2.6800978,
-      "change_percent": 1.9869898000000001,
+      "change_percent": 1.98699,
       "market_cap": 308269973504
     },
     {
       "code": "MRVL",
       "name": "Marvell Technology",
-      "per": 103.50943,
+      "per": 102.8625,
       "pbr": 7.5794415,
-      "change_percent": 1.888196,
+      "change_percent": 1.8881999999999999,
       "market_cap": 148004945920
     },
     {
       "code": "NXPI",
       "name": "NXP Semiconductors",
-      "per": 21.222658,
+      "per": 21.122942,
       "pbr": 5.6245046,
-      "change_percent": 1.7733103,
+      "change_percent": 1.7733098999999999,
       "market_cap": 67988770816
     },
     {
@@ -441,7 +441,7 @@
       "name": "Lumentum",
       "per": null,
       "pbr": 12.759857,
-      "change_percent": 1.7570741,
+      "change_percent": 1.7570698999999999,
       "market_cap": 58400174080
     },
     {
@@ -449,7 +449,7 @@
       "name": "Astera Labs",
       "per": 83.78261,
       "pbr": 18.525606,
-      "change_percent": 1.7325785,
+      "change_percent": 1.7325799999999998,
       "market_cap": 37048557568
     },
     {
@@ -457,7 +457,7 @@
       "name": "Analog Devices",
       "per": 36.665318,
       "pbr": 5.161777,
-      "change_percent": 1.6910173,
+      "change_percent": 1.6910201,
       "market_cap": 175028125696
     },
     {
@@ -465,15 +465,15 @@
       "name": "Fastenal",
       "per": 42.67213,
       "pbr": 14.393144,
-      "change_percent": 1.6399845,
+      "change_percent": 1.6399799,
       "market_cap": 59728519168
     },
     {
       "code": "KLAC",
       "name": "KLA Corporation",
-      "per": 34.880894,
+      "per": 35.319096,
       "pbr": 28.085915,
-      "change_percent": 1.5715906000000002,
+      "change_percent": 1.5715898999999998,
       "market_cap": 183157440512
     },
     {
@@ -481,7 +481,7 @@
       "name": "Ferrovial",
       "per": 34.25824,
       "pbr": 6.9934683,
-      "change_percent": 1.5306931,
+      "change_percent": 1.5306899,
       "market_cap": 44713811968
     }
   ],
@@ -492,7 +492,7 @@
       "name": "Comcast",
       "per": 8.364198,
       "pbr": 1.0394692,
-      "change_percent": 0.63126655,
+      "change_percent": 0.631267,
       "market_cap": 96232267776
     },
     {
@@ -500,7 +500,7 @@
       "name": "PDD Holdings",
       "per": 9.737812,
       "pbr": 1.7764411,
-      "change_percent": 0.6156894399999999,
+      "change_percent": 0.61568897,
       "market_cap": 127934873600
     },
     {
@@ -508,24 +508,24 @@
       "name": "PayPal",
       "per": 10.767176,
       "pbr": 2.4238517,
-      "change_percent": 1.4474449,
+      "change_percent": 1.44744,
       "market_cap": 46865739776
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.093332,
+      "pbr": 2.3805532,
+      "change_percent": 1.10995,
+      "market_cap": 47945826304
     },
     {
       "code": "GEHC",
       "name": "GE HealthCare",
       "per": 16.574423,
       "pbr": 3.0778213,
-      "change_percent": 0.66207875,
+      "change_percent": 0.662079,
       "market_cap": 35746017280
-    },
-    {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.591064,
-      "pbr": 2.3805532,
-      "change_percent": 1.1099451999999999,
-      "market_cap": 47945826304
     }
   ],
   "per_rise": [
@@ -534,7 +534,7 @@
       "name": "Western Digital",
       "per": 13.297396,
       "pbr": 14.507701,
-      "change_percent": 3.1635832,
+      "change_percent": 3.16358,
       "market_cap": 135737098240
     },
     {
@@ -542,7 +542,7 @@
       "name": "Nvidia",
       "per": 15.856981,
       "pbr": 12.70619,
-      "change_percent": 4.3578193,
+      "change_percent": 4.357819999999999,
       "market_cap": 3379439861760
     }
   ],
@@ -552,7 +552,7 @@
       "name": "Nebius Group",
       "per": null,
       "pbr": 2.2699883,
-      "change_percent": 2.450821,
+      "change_percent": 2.45082,
       "market_cap": 27916527616
     },
     {
@@ -560,9 +560,9 @@
       "name": "Intel",
       "per": null,
       "pbr": 2.6800978,
-      "change_percent": 1.9869898000000001,
+      "change_percent": 1.98699,
       "market_cap": 308269973504
     }
   ],
-  "generated_at": "2026-12-23T22:27:56+00:00"
+  "generated_at": "2026-12-24T04:18:38+00:00"
 }
