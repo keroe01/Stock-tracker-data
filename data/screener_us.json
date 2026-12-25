@@ -43,7 +43,7 @@
     {
       "code": "SYF",
       "name": "SYNCHRONY FINANCIAL",
-      "per": 6.6297827,
+      "per": 6.692067,
       "pbr": 1.3440251,
       "change_percent": 0.9765299999999999,
       "market_cap": 19964166144
@@ -57,6 +57,14 @@
       "market_cap": 14071533568
     },
     {
+      "code": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "per": 6.8572073,
+      "pbr": 4.6842036,
+      "change_percent": -1.40592,
+      "market_cap": 859512700928
+    },
+    {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
       "per": 6.9052176,
@@ -65,17 +73,9 @@
       "market_cap": 24949602304
     },
     {
-      "code": "MU",
-      "name": "MICRON TECHNOLOGY INC",
-      "per": 6.9550776,
-      "pbr": 4.6842036,
-      "change_percent": -1.40592,
-      "market_cap": 859512700928
-    },
-    {
       "code": "MPC",
       "name": "MARATHON PETROLEUM CORP",
-      "per": 7.227399,
+      "per": 7.2546067,
       "pbr": 4.3383574,
       "change_percent": 0.386588,
       "market_cap": 99693436928
@@ -99,7 +99,7 @@
     {
       "code": "PSX",
       "name": "PHILLIPS 66",
-      "per": 8.074417,
+      "per": 8.108082,
       "pbr": 2.8724492,
       "change_percent": 0.41706499999999996,
       "market_cap": 98614190080
@@ -121,20 +121,20 @@
       "market_cap": 101937831936
     },
     {
-      "code": "ACGL",
-      "name": "ARCH CAPITAL GROUP LTD",
-      "per": 8.372771,
-      "pbr": 1.5151114,
-      "change_percent": 0.928003,
-      "market_cap": 33633277952
-    },
-    {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
       "per": 8.4098015,
       "pbr": 1.0582045,
       "change_percent": 1.3853299,
       "market_cap": 14937587712
+    },
+    {
+      "code": "ACGL",
+      "name": "ARCH CAPITAL GROUP LTD",
+      "per": 8.448079,
+      "pbr": 1.5151114,
+      "change_percent": 0.928003,
+      "market_cap": 33633277952
     },
     {
       "code": "LULU",
@@ -145,20 +145,20 @@
       "market_cap": 10379512832
     },
     {
-      "code": "CMCSA",
-      "name": "COMCAST CORP CLASS A",
-      "per": 8.576802,
-      "pbr": 1.0494419,
-      "change_percent": 0.9594100499999999,
-      "market_cap": 97155530752
-    },
-    {
       "code": "HIG",
       "name": "HARTFORD INSURANCE GROUP INC",
       "per": 8.630174,
       "pbr": 1.8712639,
       "change_percent": 1.18973,
       "market_cap": 34571202560
+    },
+    {
+      "code": "CMCSA",
+      "name": "COMCAST CORP CLASS A",
+      "per": 8.658228,
+      "pbr": 1.0494419,
+      "change_percent": 0.9594100499999999,
+      "market_cap": 97155530752
     }
   ],
   "pbr": [
@@ -293,7 +293,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.576802,
+      "per": 8.658228,
       "pbr": 1.0494419,
       "change_percent": 0.9594100499999999,
       "market_cap": 97155530752
@@ -335,7 +335,7 @@
     {
       "code": "TPR",
       "name": "TAPESTRY INC",
-      "per": 15.780073,
+      "per": 16.6928,
       "pbr": 74.68085,
       "change_percent": 5.79178,
       "market_cap": 25521596416
@@ -383,7 +383,7 @@
     {
       "code": "TSCO",
       "name": "TRACTOR SUPPLY COMPANY",
-      "per": 19.026041,
+      "per": 19.639784,
       "pbr": 7.130587,
       "change_percent": 3.30882,
       "market_cap": 18943496192
@@ -471,7 +471,7 @@
     {
       "code": "IT",
       "name": "GARTNER INC",
-      "per": 12.263821,
+      "per": 12.553725,
       "pbr": null,
       "change_percent": 2.32979,
       "market_cap": 11055006720
@@ -514,7 +514,7 @@
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.576802,
+      "per": 8.658228,
       "pbr": 1.0494419,
       "change_percent": 0.9594100499999999,
       "market_cap": 97155530752
@@ -539,5 +539,5 @@
       "market_cap": 44237832192
     }
   ],
-  "generated_at": "2026-12-25T03:59:43+00:00"
+  "generated_at": "2026-12-25T11:21:20+00:00"
 }
