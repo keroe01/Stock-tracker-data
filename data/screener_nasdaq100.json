@@ -75,18 +75,10 @@
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 14.922602,
+      "per": 15.101829,
       "pbr": 5.3908963,
       "change_percent": 1.2959800000000001,
       "market_cap": 3555424731136
-    },
-    {
-      "code": "GOOGL",
-      "name": "Alphabet Inc.(Class A)",
-      "per": 15.153131,
-      "pbr": 5.460053,
-      "change_percent": 1.20586,
-      "market_cap": 3601035427840
     },
     {
       "code": "NVDA",
@@ -95,6 +87,14 @@
       "pbr": 12.798232,
       "change_percent": 0.724383,
       "market_cap": 3403919917056
+    },
+    {
+      "code": "GOOGL",
+      "name": "Alphabet Inc.(Class A)",
+      "per": 15.295562,
+      "pbr": 5.460053,
+      "change_percent": 1.20586,
+      "market_cap": 3601035427840
     },
     {
       "code": "INTU",
@@ -605,5 +605,5 @@
       "market_cap": 47488733184
     }
   ],
-  "generated_at": "2026-12-25T11:21:20+00:00"
+  "generated_at": "2026-12-25T18:09:15+00:00"
 }
