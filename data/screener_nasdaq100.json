@@ -105,20 +105,20 @@
       "market_cap": 74933321728
     },
     {
-      "code": "BKR",
-      "name": "Baker Hughes",
-      "per": 16.273333,
-      "pbr": 2.407179,
-      "change_percent": 1.11847995,
-      "market_cap": 48482091008
-    },
-    {
       "code": "BKNG",
       "name": "Booking Holdings",
       "per": 16.59436,
       "pbr": null,
       "change_percent": 1.1770900000000002,
       "market_cap": 113786290176
+    },
+    {
+      "code": "BKR",
+      "name": "Baker Hughes",
+      "per": 16.776632,
+      "pbr": 2.407179,
+      "change_percent": 1.11847995,
+      "market_cap": 48482091008
     },
     {
       "code": "GEHC",
@@ -253,7 +253,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.273333,
+      "per": 16.776632,
       "pbr": 2.407179,
       "change_percent": 1.11847995,
       "market_cap": 48482091008
@@ -335,7 +335,7 @@
     {
       "code": "AXON",
       "name": "Axon Enterprise",
-      "per": 146.35548,
+      "per": 141.64952,
       "pbr": 9.530949,
       "change_percent": 3.91574,
       "market_cap": 35873554432
@@ -523,7 +523,7 @@
     {
       "code": "BKR",
       "name": "Baker Hughes",
-      "per": 16.273333,
+      "per": 16.776632,
       "pbr": 2.407179,
       "change_percent": 1.11847995,
       "market_cap": 48482091008
@@ -605,5 +605,5 @@
       "market_cap": 47488733184
     }
   ],
-  "generated_at": "2026-12-26T03:57:59+00:00"
+  "generated_at": "2026-12-26T10:48:17+00:00"
 }
