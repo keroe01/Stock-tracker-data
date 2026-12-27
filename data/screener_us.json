@@ -17,9 +17,17 @@
       "market_cap": 29938741248
     },
     {
+      "code": "SMCI",
+      "name": "SUPER MICRO COMPUTER INC",
+      "per": 5.839663,
+      "pbr": 1.5407737,
+      "change_percent": 1.0219003,
+      "market_cap": 18247413760
+    },
+    {
       "code": "SNDK",
       "name": "SANDISK CORP",
-      "per": 5.5920715,
+      "per": 5.8501673,
       "pbr": 5.5561905,
       "change_percent": 0.16606156,
       "market_cap": 99557015552
@@ -27,26 +35,10 @@
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 5.993876,
+      "per": 6.028056,
       "pbr": 2.1710055,
       "change_percent": 1.2916800000000002,
       "market_cap": 65393479680
-    },
-    {
-      "code": "SMCI",
-      "name": "SUPER MICRO COMPUTER INC",
-      "per": 6.030501,
-      "pbr": 1.5407737,
-      "change_percent": 1.0219003,
-      "market_cap": 18247413760
-    },
-    {
-      "code": "APA",
-      "name": "APA CORP",
-      "per": 6.620853,
-      "pbr": 1.9839991,
-      "change_percent": 0.8178979,
-      "market_cap": 14071533568
     },
     {
       "code": "SYF",
@@ -55,6 +47,14 @@
       "pbr": 1.3440251,
       "change_percent": 0.9765299999999999,
       "market_cap": 19964166144
+    },
+    {
+      "code": "APA",
+      "name": "APA CORP",
+      "per": 6.814634,
+      "pbr": 1.9839991,
+      "change_percent": 0.8178979,
+      "market_cap": 14071533568
     },
     {
       "code": "MU",
@@ -67,7 +67,7 @@
     {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "per": 6.8905416,
+      "per": 6.9052176,
       "pbr": 1.4011884,
       "change_percent": 0.7457980000000001,
       "market_cap": 24949602304
@@ -105,12 +105,28 @@
       "market_cap": 98614190080
     },
     {
+      "code": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES B",
+      "per": 8.173752,
+      "pbr": 1.5029863,
+      "change_percent": 1.3147199999999999,
+      "market_cap": 11418001408
+    },
+    {
       "code": "VLO",
       "name": "VALERO ENERGY CORP",
       "per": 8.312941,
       "pbr": 3.6440492,
       "change_percent": -0.481913,
       "market_cap": 101937831936
+    },
+    {
+      "code": "EG",
+      "name": "EVEREST GROUP LTD",
+      "per": 8.4098015,
+      "pbr": 1.0582045,
+      "change_percent": 1.3853299,
+      "market_cap": 14937587712
     },
     {
       "code": "ACGL",
@@ -129,25 +145,9 @@
       "market_cap": 10379512832
     },
     {
-      "code": "EG",
-      "name": "EVEREST GROUP LTD",
-      "per": 8.509179,
-      "pbr": 1.0582045,
-      "change_percent": 1.3853299,
-      "market_cap": 14937587712
-    },
-    {
-      "code": "UHS",
-      "name": "UNIVERSAL HEALTH SERVICES B",
-      "per": 8.551382,
-      "pbr": 1.5029863,
-      "change_percent": 1.3147199999999999,
-      "market_cap": 11418001408
-    },
-    {
       "code": "HIG",
       "name": "HARTFORD INSURANCE GROUP INC",
-      "per": 8.65328,
+      "per": 8.630174,
       "pbr": 1.8712639,
       "change_percent": 1.18973,
       "market_cap": 34571202560
@@ -165,8 +165,8 @@
     {
       "code": "LEN",
       "name": "LENNAR CORP A",
-      "per": 18.360464,
-      "pbr": 0.6938067,
+      "per": 12.053435,
+      "pbr": 0.696961,
       "change_percent": -0.25268502,
       "market_cap": 15025778688
     },
@@ -205,7 +205,7 @@
     {
       "code": "VICI",
       "name": "VICI PROPERTIES INC",
-      "per": 11.152778,
+      "per": 11.257009,
       "pbr": 0.9143009,
       "change_percent": 1.34623,
       "market_cap": 26525151232
@@ -213,7 +213,7 @@
     {
       "code": "TFC",
       "name": "TRUIST FINANCIAL CORP",
-      "per": 10.987179,
+      "per": 11.043814,
       "pbr": 0.916068,
       "change_percent": 0.966069,
       "market_cap": 51355230208
@@ -221,7 +221,7 @@
     {
       "code": "HBAN",
       "name": "HUNTINGTON BANCSHARES INC",
-      "per": 11.231404,
+      "per": 11.139344,
       "pbr": 0.93485594,
       "change_percent": 1.4936504,
       "market_cap": 27389112320
@@ -229,7 +229,7 @@
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.937622,
+      "per": 10.958984,
       "pbr": 0.97067726,
       "change_percent": 0.66379397,
       "market_cap": 185747046400
@@ -237,7 +237,7 @@
     {
       "code": "COF",
       "name": "CAPITAL ONE FINANCIAL CORP",
-      "per": 10.531863,
+      "per": 10.564229,
       "pbr": 0.9824634,
       "change_percent": 0.614648,
       "market_cap": 103391526912
@@ -261,7 +261,7 @@
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 11.251509,
+      "per": 11.342799,
       "pbr": 1.0262622,
       "change_percent": 1.10287,
       "market_cap": 23441385472
@@ -277,7 +277,7 @@
     {
       "code": "AIG",
       "name": "AMERICAN INTERNATIONAL GROUP",
-      "per": 12.508885,
+      "per": 12.529126,
       "pbr": 1.0329509,
       "change_percent": 1.24215,
       "market_cap": 40142721024
@@ -301,7 +301,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.509179,
+      "per": 8.4098015,
       "pbr": 1.0582045,
       "change_percent": 1.3853299,
       "market_cap": 14937587712
@@ -327,7 +327,7 @@
     {
       "code": "GNRC",
       "name": "GENERAC HOLDINGS INC",
-      "per": 47.24852,
+      "per": 46.245174,
       "pbr": 4.6912637,
       "change_percent": 6.40992,
       "market_cap": 14130810880
@@ -343,7 +343,7 @@
     {
       "code": "LVS",
       "name": "LAS VEGAS SANDS CORP",
-      "per": 15.254167,
+      "per": 15.004098,
       "pbr": null,
       "change_percent": 3.9761499999999996,
       "market_cap": 21988642816
@@ -391,7 +391,7 @@
     {
       "code": "CHTR",
       "name": "CHARTER COMMUNICATIONS INC A",
-      "per": 16.32478,
+      "per": 17.337406,
       "pbr": 1.9223635,
       "change_percent": 2.9523434,
       "market_cap": 33029640192
@@ -399,7 +399,7 @@
     {
       "code": "HPQ",
       "name": "HP INC",
-      "per": 12.199999,
+      "per": 12.291044,
       "pbr": 55.548058,
       "change_percent": 2.8732,
       "market_cap": 29178697728
@@ -455,7 +455,7 @@
     {
       "code": "DELL",
       "name": "DELL TECHNOLOGIES  C",
-      "per": 15.586425,
+      "per": 15.391756,
       "pbr": null,
       "change_percent": 2.47803,
       "market_cap": 230526074880
@@ -463,8 +463,8 @@
     {
       "code": "FDS",
       "name": "FACTSET RESEARCH SYSTEMS INC",
-      "per": 21.306795,
-      "pbr": 5.4675145,
+      "per": 20.343382,
+      "pbr": 5.2844453,
       "change_percent": 2.41489,
       "market_cap": 10944766976
     },
@@ -506,7 +506,7 @@
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.509179,
+      "per": 8.4098015,
       "pbr": 1.0582045,
       "change_percent": 1.3853299,
       "market_cap": 14937587712
@@ -539,5 +539,5 @@
       "market_cap": 44237832192
     }
   ],
-  "generated_at": "2026-12-27T08:00:45+00:00"
+  "generated_at": "2026-12-27T15:11:15+00:00"
 }

@@ -3,7 +3,7 @@
     {
       "code": "SNDK",
       "name": "Sandisk",
-      "per": 5.5920715,
+      "per": 5.8501673,
       "pbr": 5.5561905,
       "change_percent": 0.16606156,
       "market_cap": 99557015552
@@ -75,7 +75,7 @@
     {
       "code": "GOOG",
       "name": "Alphabet Inc.(Class C)",
-      "per": 15.093946,
+      "per": 15.101829,
       "pbr": 5.3908963,
       "change_percent": 1.2959762499999998,
       "market_cap": 3555424731136
@@ -91,7 +91,7 @@
     {
       "code": "GOOGL",
       "name": "Alphabet Inc.(Class A)",
-      "per": 15.311553,
+      "per": 15.295562,
       "pbr": 5.460053,
       "change_percent": 1.2058565,
       "market_cap": 3601035427840
@@ -113,14 +113,6 @@
       "market_cap": 113786290176
     },
     {
-      "code": "TMUS",
-      "name": "T-Mobile US",
-      "per": 16.67213,
-      "pbr": 3.26343,
-      "change_percent": 2.0120389999999997,
-      "market_cap": 183137632256
-    },
-    {
       "code": "BKR",
       "name": "Baker Hughes",
       "per": 16.776632,
@@ -135,6 +127,14 @@
       "pbr": 3.1000116,
       "change_percent": 0.72097103,
       "market_cap": 36003733504
+    },
+    {
+      "code": "TMUS",
+      "name": "T-Mobile US",
+      "per": 17.033499,
+      "pbr": 3.26343,
+      "change_percent": 2.0120389999999997,
+      "market_cap": 183137632256
     },
     {
       "code": "EXC",
@@ -181,7 +181,7 @@
     {
       "code": "GM",
       "name": "General Motors",
-      "per": 19.671675,
+      "per": 20.05908,
       "pbr": 1.2391857,
       "change_percent": 1.1698460000000002,
       "market_cap": 77328179200
@@ -317,7 +317,7 @@
     {
       "code": "MDLN",
       "name": "Medline Inc.",
-      "per": 95.681816,
+      "per": 100.2381,
       "pbr": 3.1359403,
       "change_percent": 1.0319182999999998,
       "market_cap": 55134846976
@@ -359,7 +359,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.67213,
+      "per": 17.033499,
       "pbr": 3.26343,
       "change_percent": 2.0120389999999997,
       "market_cap": 183137632256
@@ -471,7 +471,7 @@
     {
       "code": "ADSK",
       "name": "Autodesk",
-      "per": 24.848864,
+      "per": 24.377926,
       "pbr": 11.909482,
       "change_percent": 1.3299328,
       "market_cap": 45483360256
@@ -565,7 +565,7 @@
     {
       "code": "TMUS",
       "name": "T-Mobile US",
-      "per": 16.67213,
+      "per": 17.033499,
       "pbr": 3.26343,
       "change_percent": 2.0120389999999997,
       "market_cap": 183137632256
@@ -605,5 +605,5 @@
       "market_cap": 47488733184
     }
   ],
-  "generated_at": "2026-12-27T08:00:46+00:00"
+  "generated_at": "2026-12-27T15:11:16+00:00"
 }
