@@ -1,488 +1,488 @@
 {
   "per": [
     {
-      "code": "FIS",
-      "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.7051852,
-      "pbr": 0.7952305,
-      "change_percent": 1.6666699999999999,
-      "market_cap": 12891911168
-    },
-    {
       "code": "ECHO",
       "name": "ECHOSTAR CORP A",
-      "per": 3.7306018,
-      "pbr": 1.7659881,
-      "change_percent": -0.15526798,
-      "market_cap": 29938741248
+      "per": 3.609681,
+      "pbr": 1.7087467,
+      "change_percent": -3.242428,
+      "market_cap": 28968329216
     },
     {
-      "code": "SMCI",
-      "name": "SUPER MICRO COMPUTER INC",
-      "per": 5.839663,
-      "pbr": 1.5407737,
-      "change_percent": 1.0219003,
-      "market_cap": 18247413760
+      "code": "FIS",
+      "name": "FIDELITY NATIONAL INFO SERV",
+      "per": 3.7229779,
+      "pbr": 0.79904926,
+      "change_percent": 0.480208,
+      "market_cap": 12953819136
     },
     {
       "code": "SNDK",
       "name": "SANDISK CORP",
-      "per": 5.8501673,
-      "pbr": 5.5561905,
-      "change_percent": 0.16606156,
-      "market_cap": 99557015552
+      "per": 5.5703325,
+      "pbr": 5.534591,
+      "change_percent": -0.38874494,
+      "market_cap": 99169992704
+    },
+    {
+      "code": "SMCI",
+      "name": "SUPER MICRO COMPUTER INC",
+      "per": 5.8061,
+      "pbr": 1.48344,
+      "change_percent": -3.7211010000000004,
+      "market_cap": 17568409600
     },
     {
       "code": "ALL",
       "name": "ALLSTATE CORP",
-      "per": 6.028056,
-      "pbr": 2.1710055,
-      "change_percent": 1.2916800000000002,
-      "market_cap": 65393479680
+      "per": 5.988433,
+      "pbr": 2.169034,
+      "change_percent": -0.09081252000000001,
+      "market_cap": 65334091776
     },
     {
       "code": "SYF",
       "name": "SYNCHRONY FINANCIAL",
-      "per": 6.692067,
-      "pbr": 1.3440251,
-      "change_percent": 0.9765299999999999,
-      "market_cap": 19964166144
+      "per": 6.6738,
+      "pbr": 1.3403563,
+      "change_percent": -0.27296713,
+      "market_cap": 19909670912
     },
     {
       "code": "APA",
       "name": "APA CORP",
-      "per": 6.814634,
-      "pbr": 1.9839991,
-      "change_percent": 0.8178979,
-      "market_cap": 14071533568
+      "per": 6.6777253,
+      "pbr": 2.0010414,
+      "change_percent": 0.858985,
+      "market_cap": 14192406528
     },
     {
       "code": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "per": 6.8572073,
-      "pbr": 4.6842036,
-      "change_percent": -1.4059151,
-      "market_cap": 859512700928
+      "per": 6.7020564,
+      "pbr": 4.578219,
+      "change_percent": -2.2433015000000003,
+      "market_cap": 840065417216
     },
     {
       "code": "EIX",
       "name": "EDISON INTERNATIONAL",
-      "per": 6.9052176,
-      "pbr": 1.4011884,
-      "change_percent": 0.7457980000000001,
-      "market_cap": 24949602304
-    },
-    {
-      "code": "MPC",
-      "name": "MARATHON PETROLEUM CORP",
-      "per": 7.2546067,
-      "pbr": 4.3383574,
-      "change_percent": 0.386588,
-      "market_cap": 99693436928
+      "per": 6.9038253,
+      "pbr": 1.4038897,
+      "change_percent": 0.19278224,
+      "market_cap": 24997701632
     },
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.432269,
-      "pbr": 1.020181,
-      "change_percent": 1.1032893,
-      "market_cap": 19894665216
+      "per": 7.106126,
+      "pbr": 0.9754134,
+      "change_percent": -4.3882042000000006,
+      "market_cap": 19021647872
+    },
+    {
+      "code": "MPC",
+      "name": "MARATHON PETROLEUM CORP",
+      "per": 7.224688,
+      "pbr": 4.320465,
+      "change_percent": -0.4124132,
+      "market_cap": 99282288640
     },
     {
       "code": "CF",
       "name": "CF INDUSTRIES HOLDINGS INC",
-      "per": 7.8081803,
-      "pbr": 2.8726358,
-      "change_percent": 1.0311199,
-      "market_cap": 16196665344
+      "per": 7.872355,
+      "pbr": 2.8962457,
+      "change_percent": 0.8218895,
+      "market_cap": 16329784320
     },
     {
       "code": "PSX",
       "name": "PHILLIPS 66",
-      "per": 8.108082,
-      "pbr": 2.8724492,
-      "change_percent": 0.41706499999999996,
-      "market_cap": 98614190080
-    },
-    {
-      "code": "UHS",
-      "name": "UNIVERSAL HEALTH SERVICES B",
-      "per": 8.173752,
-      "pbr": 1.5029863,
-      "change_percent": 1.3147199999999999,
-      "market_cap": 11418001408
+      "per": 8.157152,
+      "pbr": 2.8898332,
+      "change_percent": 0.6051970999999999,
+      "market_cap": 99211001856
     },
     {
       "code": "VLO",
       "name": "VALERO ENERGY CORP",
-      "per": 8.312941,
-      "pbr": 3.6440492,
-      "change_percent": -0.481913,
-      "market_cap": 101937831936
-    },
-    {
-      "code": "EG",
-      "name": "EVEREST GROUP LTD",
-      "per": 8.4098015,
-      "pbr": 1.0582045,
-      "change_percent": 1.3853299,
-      "market_cap": 14937587712
+      "per": 8.302385,
+      "pbr": 3.6394224,
+      "change_percent": -0.12696455,
+      "market_cap": 101808406528
     },
     {
       "code": "ACGL",
       "name": "ARCH CAPITAL GROUP LTD",
-      "per": 8.448079,
-      "pbr": 1.5151114,
-      "change_percent": 0.9280032500000001,
-      "market_cap": 33633277952
+      "per": 8.492641,
+      "pbr": 1.5231035,
+      "change_percent": 0.52748565,
+      "market_cap": 33810690048
+    },
+    {
+      "code": "EG",
+      "name": "EVEREST GROUP LTD",
+      "per": 8.567525,
+      "pbr": 1.0654604,
+      "change_percent": 0.6856824699999999,
+      "market_cap": 15040012288
+    },
+    {
+      "code": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES B",
+      "per": 8.6083765,
+      "pbr": 1.5130036,
+      "change_percent": 0.6664944,
+      "market_cap": 11494102016
+    },
+    {
+      "code": "FSLR",
+      "name": "FIRST SOLAR INC",
+      "per": 8.684499,
+      "pbr": 1.4832467,
+      "change_percent": 0.2503672,
+      "market_cap": 16138831872
     },
     {
       "code": "LULU",
       "name": "LULULEMON ATHLETICA INC",
-      "per": 8.503979,
-      "pbr": 2.2258222,
-      "change_percent": 0.7436881000000001,
-      "market_cap": 10379512832
-    },
-    {
-      "code": "HIG",
-      "name": "HARTFORD INSURANCE GROUP INC",
-      "per": 8.630174,
-      "pbr": 1.8712639,
-      "change_percent": 1.18973,
-      "market_cap": 34571202560
+      "per": 8.689248,
+      "pbr": 2.2743144,
+      "change_percent": 2.1786212999999996,
+      "market_cap": 10605642752
     },
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.658228,
-      "pbr": 1.0494419,
-      "change_percent": 0.9594103999999999,
-      "market_cap": 97155530752
+      "per": 8.70095,
+      "pbr": 1.0546201,
+      "change_percent": 0.49342186999999993,
+      "market_cap": 97634918400
     }
   ],
   "pbr": [
     {
       "code": "LEN",
       "name": "LENNAR CORP A",
-      "per": 12.053435,
-      "pbr": 0.696961,
-      "change_percent": -0.25268502,
-      "market_cap": 15025778688
+      "per": 18.627907,
+      "pbr": 0.70391285,
+      "change_percent": 1.4566213,
+      "market_cap": 15244647424
     },
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.7051852,
-      "pbr": 0.7952305,
-      "change_percent": 1.6666699999999999,
-      "market_cap": 12891911168
+      "per": 3.7229779,
+      "pbr": 0.79904926,
+      "change_percent": 0.480208,
+      "market_cap": 12953819136
     },
     {
       "code": "KHC",
       "name": "KRAFT HEINZ CO/THE",
       "per": null,
-      "pbr": 0.80864924,
-      "change_percent": 2.80335,
-      "market_cap": 29086676992
+      "pbr": 0.8150671,
+      "change_percent": 0.7936495,
+      "market_cap": 29317523456
     },
     {
       "code": "SKYD",
       "name": "SKYDANCE CORP",
       "per": null,
-      "pbr": 0.823861,
-      "change_percent": 3.4198201999999998,
-      "market_cap": 44237832192
+      "pbr": 0.8280882,
+      "change_percent": 1.0894417,
+      "market_cap": 44464820224
     },
     {
       "code": "APTV",
       "name": "APTIV PLC",
-      "per": 10.497208,
-      "pbr": 0.87089527,
-      "change_percent": 0.723668,
-      "market_cap": 7607322624
-    },
-    {
-      "code": "VICI",
-      "name": "VICI PROPERTIES INC",
-      "per": 11.257009,
-      "pbr": 0.9143009,
-      "change_percent": 1.34623,
-      "market_cap": 26525151232
+      "per": 10.511173,
+      "pbr": 0.872054,
+      "change_percent": 0.13304746,
+      "market_cap": 7617444352
     },
     {
       "code": "TFC",
       "name": "TRUIST FINANCIAL CORP",
-      "per": 11.043814,
-      "pbr": 0.916068,
-      "change_percent": 0.966069,
-      "market_cap": 51355230208
+      "per": 11.050258,
+      "pbr": 0.9166025,
+      "change_percent": 0.05834662,
+      "market_cap": 51385192448
+    },
+    {
+      "code": "VICI",
+      "name": "VICI PROPERTIES INC",
+      "per": 11.233795,
+      "pbr": 0.9209428,
+      "change_percent": 0.72643934,
+      "market_cap": 26717841408
     },
     {
       "code": "HBAN",
       "name": "HUNTINGTON BANCSHARES INC",
-      "per": 11.139344,
-      "pbr": 0.93485594,
-      "change_percent": 1.4936504,
-      "market_cap": 27389112320
+      "per": 11.173553,
+      "pbr": 0.93004066,
+      "change_percent": -0.51508234,
+      "market_cap": 27248035840
     },
     {
       "code": "C",
       "name": "CITIGROUP INC",
-      "per": 10.937622,
-      "pbr": 0.97067726,
-      "change_percent": 0.66379397,
-      "market_cap": 185747046400
-    },
-    {
-      "code": "COF",
-      "name": "CAPITAL ONE FINANCIAL CORP",
-      "per": 10.564229,
-      "pbr": 0.9824634,
-      "change_percent": 0.614648,
-      "market_cap": 103391526912
-    },
-    {
-      "code": "PCG",
-      "name": "P G + E CORP",
-      "per": 11.118519,
-      "pbr": 1.0019358,
-      "change_percent": 1.4874901,
-      "market_cap": 33058469888
+      "per": 10.922027,
+      "pbr": 0.9692933,
+      "change_percent": -0.14258034,
+      "market_cap": 185482215424
     },
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.432269,
-      "pbr": 1.020181,
-      "change_percent": 1.1032893,
-      "market_cap": 19894665216
+      "per": 7.106126,
+      "pbr": 0.9754134,
+      "change_percent": -4.3882042000000006,
+      "market_cap": 19021647872
+    },
+    {
+      "code": "COF",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "per": 10.505515,
+      "pbr": 0.9800055,
+      "change_percent": -0.25017912999999997,
+      "market_cap": 103132864512
+    },
+    {
+      "code": "PCG",
+      "name": "P G + E CORP",
+      "per": 11.114815,
+      "pbr": 1.001602,
+      "change_percent": -0.033311890000000004,
+      "market_cap": 33047457792
     },
     {
       "code": "CFG",
       "name": "CITIZENS FINANCIAL GROUP",
-      "per": 11.296969,
-      "pbr": 1.0262622,
-      "change_percent": 1.10287,
-      "market_cap": 23441385472
+      "per": 11.284849,
+      "pbr": 1.025161,
+      "change_percent": -0.10729177000000001,
+      "market_cap": 23416236032
     },
     {
       "code": "GPN",
       "name": "GLOBAL PAYMENTS INC",
-      "per": 161.30357,
-      "pbr": 1.0329095,
-      "change_percent": 0.9725050000000001,
-      "market_cap": 23904552960
+      "per": 161.04463,
+      "pbr": 1.0312513,
+      "change_percent": -0.16052726,
+      "market_cap": 23866179584
     },
     {
       "code": "AIG",
       "name": "AMERICAN INTERNATIONAL GROUP",
-      "per": 12.529126,
-      "pbr": 1.0329509,
-      "change_percent": 1.24215,
-      "market_cap": 40142721024
+      "per": 12.574313,
+      "pbr": 1.0383538,
+      "change_percent": 0.5230515,
+      "market_cap": 40352690176
     },
     {
       "code": "BG",
       "name": "BUNGE GLOBAL SA",
-      "per": 15.087628,
-      "pbr": 1.0353488,
-      "change_percent": 0.45760702,
-      "market_cap": 16872017920
+      "per": 15.274914,
+      "pbr": 1.0482008,
+      "change_percent": 1.2413211,
+      "market_cap": 17081453568
     },
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.658228,
-      "pbr": 1.0494419,
-      "change_percent": 0.9594103999999999,
-      "market_cap": 97155530752
+      "per": 8.70095,
+      "pbr": 1.0546201,
+      "change_percent": 0.49342186999999993,
+      "market_cap": 97634918400
     },
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.4098015,
-      "pbr": 1.0582045,
-      "change_percent": 1.3853299,
-      "market_cap": 14937587712
+      "per": 8.567525,
+      "pbr": 1.0654604,
+      "change_percent": 0.6856824699999999,
+      "market_cap": 15040012288
     },
     {
       "code": "MTB",
       "name": "M + T BANK CORP",
-      "per": 10.035006,
-      "pbr": 1.0978252,
-      "change_percent": 0.808276,
-      "market_cap": 27549452288
+      "per": 10.059039,
+      "pbr": 1.1004543,
+      "change_percent": 0.23949156,
+      "market_cap": 27615430656
     },
     {
       "code": "SW",
       "name": "SMURFIT WESTROCK PLC",
-      "per": 43.52222,
-      "pbr": 1.1403202,
-      "change_percent": 2.19149,
-      "market_cap": 20545720320
+      "per": 45.598835,
+      "pbr": 1.1416303,
+      "change_percent": 0.11488891,
+      "market_cap": 20569325568
     }
   ],
   "rise": [
     {
-      "code": "GNRC",
-      "name": "GENERAC HOLDINGS INC",
-      "per": 46.245174,
-      "pbr": 4.6912637,
-      "change_percent": 6.40992,
-      "market_cap": 14130810880
+      "code": "DLTR",
+      "name": "DOLLAR TREE INC",
+      "per": 18.696125,
+      "pbr": 8.279985,
+      "change_percent": 4.8333418,
+      "market_cap": 28711550976
     },
     {
-      "code": "TPR",
-      "name": "TAPESTRY INC",
-      "per": 16.6928,
-      "pbr": 74.68085,
-      "change_percent": 5.79178,
-      "market_cap": 25521596416
+      "code": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "per": 18.201006,
+      "pbr": 3.4352107,
+      "change_percent": 3.8491942000000003,
+      "market_cap": 31640170496
     },
     {
-      "code": "LVS",
-      "name": "LAS VEGAS SANDS CORP",
-      "per": 15.004098,
-      "pbr": null,
-      "change_percent": 3.9761499999999996,
-      "market_cap": 21988642816
+      "code": "HSY",
+      "name": "HERSHEY CO/THE",
+      "per": 20.51018,
+      "pbr": 7.473311,
+      "change_percent": 3.7598673,
+      "market_cap": 36439752704
     },
     {
-      "code": "AXON",
-      "name": "AXON ENTERPRISE INC",
-      "per": 141.64952,
-      "pbr": 9.530949,
-      "change_percent": 3.9157424000000005,
-      "market_cap": 35873554432
+      "code": "LRCX",
+      "name": "LAM RESEARCH CORP",
+      "per": 27.548435,
+      "pbr": 16.6023,
+      "change_percent": 3.2393202000000003,
+      "market_cap": 230909263872
     },
     {
-      "code": "COIN",
-      "name": "COINBASE GLOBAL INC  CLASS A",
-      "per": null,
-      "pbr": 1.9318937,
-      "change_percent": 3.5528839999999997,
-      "market_cap": 26931736576
+      "code": "TGT",
+      "name": "TARGET CORP",
+      "per": 15.10409,
+      "pbr": 4.0060143,
+      "change_percent": 2.8933253,
+      "market_cap": 73579659264
     },
     {
-      "code": "SKYD",
-      "name": "SKYDANCE CORP",
-      "per": null,
-      "pbr": 0.823861,
-      "change_percent": 3.4198201999999998,
-      "market_cap": 44237832192
+      "code": "BBY",
+      "name": "BEST BUY CO INC",
+      "per": 13.577745,
+      "pbr": 6.150963,
+      "change_percent": 2.7307056,
+      "market_cap": 19861432320
     },
     {
-      "code": "TRMB",
-      "name": "TRIMBLE INC",
-      "per": null,
-      "pbr": 2.6896455,
-      "change_percent": 3.3144325,
-      "market_cap": 13362575360
+      "code": "TER",
+      "name": "TERADYNE INC",
+      "per": 25.937933,
+      "pbr": 9.554577,
+      "change_percent": 2.4098014,
+      "market_cap": 35231113216
+    },
+    {
+      "code": "ZBRA",
+      "name": "ZEBRA TECHNOLOGIES CORP CL A",
+      "per": 26.965643,
+      "pbr": 4.410427,
+      "change_percent": 2.3456642,
+      "market_cap": 15706727424
+    },
+    {
+      "code": "LULU",
+      "name": "LULULEMON ATHLETICA INC",
+      "per": 8.689248,
+      "pbr": 2.2743144,
+      "change_percent": 2.1786212999999996,
+      "market_cap": 10605642752
     },
     {
       "code": "TSCO",
       "name": "TRACTOR SUPPLY COMPANY",
-      "per": 19.639784,
-      "pbr": 7.130587,
-      "change_percent": 3.308818,
-      "market_cap": 18943496192
+      "per": 20.048388,
+      "pbr": 7.2789383,
+      "change_percent": 2.0804876,
+      "market_cap": 19337613312
     },
     {
-      "code": "CHTR",
-      "name": "CHARTER COMMUNICATIONS INC A",
-      "per": 17.337406,
-      "pbr": 1.9223635,
-      "change_percent": 2.9523434,
-      "market_cap": 33029640192
-    },
-    {
-      "code": "HPQ",
-      "name": "HP INC",
-      "per": 12.572519,
-      "pbr": 55.548058,
-      "change_percent": 2.8732,
-      "market_cap": 29178697728
-    },
-    {
-      "code": "KHC",
-      "name": "KRAFT HEINZ CO/THE",
+      "code": "DOW",
+      "name": "DOW INC",
       "per": null,
-      "pbr": 0.80864924,
-      "change_percent": 2.80335,
-      "market_cap": 29086676992
+      "pbr": 1.1907324,
+      "change_percent": 1.9573987000000002,
+      "market_cap": 19233542144
     },
     {
-      "code": "NOW",
-      "name": "SERVICENOW INC",
-      "per": 57.74101,
-      "pbr": 6.3607545,
-      "change_percent": 2.79201,
-      "market_cap": 83303219200
-    },
-    {
-      "code": "WDAY",
-      "name": "WORKDAY INC CLASS A",
-      "per": 33.813763,
-      "pbr": 6.3622165,
-      "change_percent": 2.6233267000000002,
-      "market_cap": 39755517952
-    },
-    {
-      "code": "AZO",
-      "name": "AUTOZONE INC",
-      "per": 19.205757,
+      "code": "MO",
+      "name": "ALTRIA GROUP INC",
+      "per": 16.031958,
       "pbr": null,
-      "change_percent": 2.5614701,
-      "market_cap": 48549580800
+      "change_percent": 1.8935917,
+      "market_cap": 129340530688
     },
     {
-      "code": "CSGP",
-      "name": "COSTAR GROUP INC",
-      "per": 74.790695,
-      "pbr": 1.6207227,
-      "change_percent": 2.551018,
-      "market_cap": 12939168768
+      "code": "AMAT",
+      "name": "APPLIED MATERIALS INC",
+      "per": 24.01347,
+      "pbr": 9.170549,
+      "change_percent": 1.8586981999999999,
+      "market_cap": 238538997760
     },
     {
-      "code": "WYNN",
-      "name": "WYNN RESORTS LTD",
-      "per": 22.844633,
-      "pbr": null,
-      "change_percent": 2.5098281,
-      "market_cap": 8293348864
+      "code": "INTC",
+      "name": "INTEL CORP",
+      "per": null,
+      "pbr": 2.6835635,
+      "change_percent": 1.7609973,
+      "market_cap": 308668628992
     },
     {
-      "code": "DELL",
-      "name": "DELL TECHNOLOGIES  C",
-      "per": 15.391756,
-      "pbr": null,
-      "change_percent": 2.47803,
-      "market_cap": 230526074880
+      "code": "KLAC",
+      "name": "KLA CORP",
+      "per": 34.95285,
+      "pbr": 28.143856,
+      "change_percent": 1.6305875,
+      "market_cap": 183535288320
     },
     {
-      "code": "FDS",
-      "name": "FACTSET RESEARCH SYSTEMS INC",
-      "per": 20.343382,
-      "pbr": 5.2844453,
-      "change_percent": 2.41489,
-      "market_cap": 10944766976
+      "code": "MKC",
+      "name": "MCCORMICK + CO NON VTG SHRS",
+      "per": 8.7441225,
+      "pbr": 1.8578069,
+      "change_percent": 1.6288308000000002,
+      "market_cap": 13010613248
     },
     {
-      "code": "IT",
-      "name": "GARTNER INC",
-      "per": 12.553725,
-      "pbr": null,
-      "change_percent": 2.32979,
-      "market_cap": 11055006720
+      "code": "GILD",
+      "name": "GILEAD SCIENCES INC",
+      "per": null,
+      "pbr": 15.789874,
+      "change_percent": 1.5859386,
+      "market_cap": 205796966400
+    },
+    {
+      "code": "CVX",
+      "name": "CHEVRON CORP",
+      "per": 15.639501,
+      "pbr": 2.1388478,
+      "change_percent": 1.5639150000000002,
+      "market_cap": 415636520960
+    },
+    {
+      "code": "ROST",
+      "name": "ROSS STORES INC",
+      "per": 23.148823,
+      "pbr": 9.049579,
+      "change_percent": 1.5613678,
+      "market_cap": 62579499008
     },
     {
       "code": "GIS",
       "name": "GENERAL MILLS INC",
       "per": null,
-      "pbr": 1.9605731,
-      "change_percent": 2.24794,
-      "market_cap": 16544151552
+      "pbr": 1.990999,
+      "change_percent": 1.5518899,
+      "market_cap": 16800898048
     }
   ],
   "triple": [],
@@ -490,54 +490,46 @@
     {
       "code": "FIS",
       "name": "FIDELITY NATIONAL INFO SERV",
-      "per": 3.7051852,
-      "pbr": 0.7952305,
-      "change_percent": 1.6666699999999999,
-      "market_cap": 12891911168
+      "per": 3.7229779,
+      "pbr": 0.79904926,
+      "change_percent": 0.480208,
+      "market_cap": 12953819136
     },
     {
       "code": "EXE",
       "name": "EXPAND ENERGY CORP",
-      "per": 7.432269,
-      "pbr": 1.020181,
-      "change_percent": 1.1032893,
-      "market_cap": 19894665216
+      "per": 7.106126,
+      "pbr": 0.9754134,
+      "change_percent": -4.3882042000000006,
+      "market_cap": 19021647872
     },
     {
       "code": "EG",
       "name": "EVEREST GROUP LTD",
-      "per": 8.4098015,
-      "pbr": 1.0582045,
-      "change_percent": 1.3853299,
-      "market_cap": 14937587712
+      "per": 8.567525,
+      "pbr": 1.0654604,
+      "change_percent": 0.6856824699999999,
+      "market_cap": 15040012288
     },
     {
       "code": "CMCSA",
       "name": "COMCAST CORP CLASS A",
-      "per": 8.658228,
-      "pbr": 1.0494419,
-      "change_percent": 0.9594103999999999,
-      "market_cap": 97155530752
+      "per": 8.70095,
+      "pbr": 1.0546201,
+      "change_percent": 0.49342186999999993,
+      "market_cap": 97634918400
     }
   ],
-  "per_rise": [],
-  "pbr_rise": [
+  "per_rise": [
     {
-      "code": "KHC",
-      "name": "KRAFT HEINZ CO/THE",
-      "per": null,
-      "pbr": 0.80864924,
-      "change_percent": 2.80335,
-      "market_cap": 29086676992
-    },
-    {
-      "code": "SKYD",
-      "name": "SKYDANCE CORP",
-      "per": null,
-      "pbr": 0.823861,
-      "change_percent": 3.4198201999999998,
-      "market_cap": 44237832192
+      "code": "LULU",
+      "name": "LULULEMON ATHLETICA INC",
+      "per": 8.689248,
+      "pbr": 2.2743144,
+      "change_percent": 2.1786212999999996,
+      "market_cap": 10605642752
     }
   ],
-  "generated_at": "2026-12-28T09:06:24+00:00"
+  "pbr_rise": [],
+  "generated_at": "2026-12-28T20:30:45+00:00"
 }
